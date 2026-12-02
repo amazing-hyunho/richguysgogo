@@ -1,77 +1,55 @@
 {
-  "crawled_at": "2026-12-01T23:41:51.227877+00:00",
+  "crawled_at": "2026-12-02T00:41:58.773224+00:00",
   "news_date": "2026-12-02",
-  "total_collected": 95,
+  "total_collected": 125,
   "topic_counts": [
+    [
+      "금리/연준",
+      10
+    ],
     [
       "반도체/AI",
       16
     ],
     [
-      "금리/연준",
+      "미국지수",
+      14
+    ],
+    [
+      "환율/달러",
       9
     ],
     [
-      "인플레이션",
-      7
-    ],
-    [
       "정책/테마",
-      11
-    ],
-    [
-      "미국지수",
-      12
+      13
     ]
   ],
   "top_articles": [
     {
+      "topic": "금리/연준",
+      "count": 10,
+      "title": "美 국채금리 일제히 상승…10년물 5% 다시 돌파 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ReWsxd0xTb3BIWVhlRDFPVWc4OTBvUXROY21hZHhhM0VLeDRlQnRsQzZEdUQ5YnlvamFiZlNEcU5ERFNOUHphejJLNjktcGEyOG5HZG40bFBicFXSAWBBVV95cUxOTnhyclFwcll4SlUxQ1lhS1hUVXVwSHhOdVlrMzY0cGdQRWJRXzZ6ZFA3UWRZang2ZnpyUlZvZ2ZJcTRVaWQ4bzQxOGYyZjRYYzVkTmtMRDZMUDVfb0FuTWk?oc=5",
+      "summary_lines": [
+        "핵심 이슈: 美 국채금리 일제히 상승…10년물 5% 다시 돌파 - 연합뉴스",
+        "시장 영향 가능성: 관련 자산/섹터 변동성 점검이 필요합니다.",
+        "세부 근거와 수치는 원문 링크를 통해 확인하세요."
+      ]
+    },
+    {
       "topic": "반도체/AI",
       "count": 16,
-      "title": "루비오 \"엔비디아, 반도체 중국 유출 조사 협조\" - 연합뉴스TV",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1MElBN2RwS1JadG5ROWYxNnFZWEZ0SXM1QVRaeWs2b3lxNTQ1MVlyZ0FxN1B4R0RsRk9pOFMtWXhZcWxRdVVWRC1xdVNBZEFVeHdZV1Q5UTFrdlNlWUlzMmZxNVhrNEU?oc=5",
+      "title": "한·대만 50차 경제협력위원회…AI·반도체 공급망 협력 논의 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KMWhiQVZVOFNEQmtIQjR1T252czI1Mnp4emFfZWZIa2UwUUE5bWk3ZUxnSmpiclI2T2NtWVdiRC10cDRPSU1BMUpBcTh3a0wteDZ2T0dNeXBVQkXSAWBBVV95cUxQZFRnM3RSRHc4TkpWTWZOMGRETkJrWmtIMms2U1Y0S1NZeWFiME9fOTFQM3hYVGx2YTZSTnFmaE1RcmVSRFoyUXRyNGlwU3ltakY1RUVWOE9VX3JUSTBjTGU?oc=5",
       "summary_lines": [
-        "핵심 이슈: 루비오 \"엔비디아, 반도체 중국 유출 조사 협조\" - 연합뉴스TV",
-        "시장 영향 가능성: 관련 자산/섹터 변동성 점검이 필요합니다.",
-        "세부 근거와 수치는 원문 링크를 통해 확인하세요."
-      ]
-    },
-    {
-      "topic": "금리/연준",
-      "count": 9,
-      "title": "[채권/외환] 美 국채 금리 급등…10년물 5% 돌파, 달러 21개월 만에 최고 - 뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJMWZvczhNTk1Ta3VrU2pPMGlHXzBTdG50Q3BhUTlMNExwRWZDWWU0YVpBTDhETENnWWl0SU5zWEtSY2tRNmc2VFNHMWRYeTZhS1hua1diTFNqOFdx?oc=5",
-      "summary_lines": [
-        "핵심 이슈: [채권/외환] 美 국채 금리 급등…10년물 5% 돌파, 달러 21개월 만에 최고 - 뉴스핌",
-        "시장 영향 가능성: 관련 자산/섹터 변동성 점검이 필요합니다.",
-        "세부 근거와 수치는 원문 링크를 통해 확인하세요."
-      ]
-    },
-    {
-      "topic": "인플레이션",
-      "count": 7,
-      "title": "베네수 월간 암호화폐 거래액 10억달러 넘어…인플레이션 여파 - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TaEY1cEowWWpTbjhWUTJOMGZaMVFlUHJ4WEpsczZSOGhNdVpnMmllUmJQN1V4aWNKX2Jnc1p3NEFuUmtKejVkTHhuZG81bUE0WVJVV0FVams5TEnSAWBBVV95cUxPcExEQmVkUUlFTUdMNWdNSzI5cUFheENMa01wZmJiRzJFSW5rMlF2N1labEJBZGxwZnJfU0toNmc3X1h6d3pnbDFHNUQ2bG42cTJpN3Z0NmcwdzMzMGZJZ1k?oc=5",
-      "summary_lines": [
-        "핵심 이슈: 베네수 월간 암호화폐 거래액 10억달러 넘어…인플레이션 여파 - 연합뉴스",
-        "시장 영향 가능성: 관련 자산/섹터 변동성 점검이 필요합니다.",
-        "세부 근거와 수치는 원문 링크를 통해 확인하세요."
-      ]
-    },
-    {
-      "topic": "정책/테마",
-      "count": 11,
-      "title": "반도체·이차전지부터 설탕·커피까지…내년 88개 품목 할당관세 - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmYnA1Y3NNYmZEdlc3SFEwTnE0cURGLTBacjh5cVoxdjRhWVJ2WWlPalVaT1FfVkJ4Zkdmd1ZKZ24tRDVBQUhfZy1jM0lWQnp0aXAzaGlLVmwyajjSAWBBVV95cUxPV3RINjQ2c2RpbnhrSUdqa2dPMTFEeF9nclM1Nk9FaVJBbmhRMTFFb05FMGd0a3lXN3IwOTE2M211YlJReWVWR2pvUkFnYUNHTmd5UEZuX0dLcllxakwyR1I?oc=5",
-      "summary_lines": [
-        "핵심 이슈: 반도체·이차전지부터 설탕·커피까지…내년 88개 품목 할당관세 - 연합뉴스",
+        "핵심 이슈: 한·대만 50차 경제협력위원회…AI·반도체 공급망 협력 논의 - 연합뉴스",
         "시장 영향 가능성: 관련 자산/섹터 변동성 점검이 필요합니다.",
         "세부 근거와 수치는 원문 링크를 통해 확인하세요."
       ]
     },
     {
       "topic": "미국지수",
-      "count": 12,
+      "count": 14,
       "title": "AI주 반등에 나스닥100 1.7%↑…美 국채금리 5% 돌파 [월가 업&다운] - 한국경제",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrdVM0cEs2OWpBbk9LRnpWY3hXbUc4OTFLaTZDTlZ0N3RIaU9zMmg5TVFtRE9UZVlIelBac0pLLVhJazVhdzcxb2l6NVgxaVhkbkU1amxmeWVSUQ?oc=5",
       "summary_lines": [
@@ -79,9 +57,49 @@
         "시장 영향 가능성: 관련 자산/섹터 변동성 점검이 필요합니다.",
         "세부 근거와 수치는 원문 링크를 통해 확인하세요."
       ]
+    },
+    {
+      "topic": "환율/달러",
+      "count": 9,
+      "title": "AI 트레이드 복귀에 달러 강세⋯\"1330원 상회할 것\" [환율전망] - 이투데이",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tUzhZM21UOWFpVDFIcmQ1OHVLRjNFWHFGOFA1dklUaENDLW5zWmlkQXFwbFdvenBWQjZzMDNrczVSTFRsUHlVZkJwNWJvSkNSM1FVSg?oc=5",
+      "summary_lines": [
+        "핵심 이슈: AI 트레이드 복귀에 달러 강세⋯\"1330원 상회할 것\" [환율전망] - 이투데이",
+        "시장 영향 가능성: 관련 자산/섹터 변동성 점검이 필요합니다.",
+        "세부 근거와 수치는 원문 링크를 통해 확인하세요."
+      ]
+    },
+    {
+      "topic": "정책/테마",
+      "count": 13,
+      "title": "다시 불거진 ’25% 관세’ 위협…민관 공동 대응 - 연합뉴스TV",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TLVQwWUNaVTZZaDFHY0pDOHJsV3B3QlZ5T0hENmw5bXN3NGlldlY1dExDb09ya2w2ODQ1QXJMdFhLOUh5UFhfVmNpSER0ZUJ6eE1XVkhlTnk3NTA0V0FIcGd1WmI5SDA?oc=5",
+      "summary_lines": [
+        "핵심 이슈: 다시 불거진 ’25% 관세’ 위협…민관 공동 대응 - 연합뉴스TV",
+        "시장 영향 가능성: 관련 자산/섹터 변동성 점검이 필요합니다.",
+        "세부 근거와 수치는 원문 링크를 통해 확인하세요."
+      ]
     }
   ],
   "sector_hot_topics": [
+    {
+      "sector": "매크로",
+      "total_count": 19,
+      "topics": [
+        {
+          "topic": "금리/연준",
+          "count": 10,
+          "title": "美 국채금리 일제히 상승…10년물 5% 다시 돌파 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ReWsxd0xTb3BIWVhlRDFPVWc4OTBvUXROY21hZHhhM0VLeDRlQnRsQzZEdUQ5YnlvamFiZlNEcU5ERFNOUHphejJLNjktcGEyOG5HZG40bFBicFXSAWBBVV95cUxOTnhyclFwcll4SlUxQ1lhS1hUVXVwSHhOdVlrMzY0cGdQRWJRXzZ6ZFA3UWRZang2ZnpyUlZvZ2ZJcTRVaWQ4bzQxOGYyZjRYYzVkTmtMRDZMUDVfb0FuTWk?oc=5"
+        },
+        {
+          "topic": "환율/달러",
+          "count": 9,
+          "title": "AI 트레이드 복귀에 달러 강세⋯\"1330원 상회할 것\" [환율전망] - 이투데이",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tUzhZM21UOWFpVDFIcmQ1OHVLRjNFWHFGOFA1dklUaENDLW5zWmlkQXFwbFdvenBWQjZzMDNrczVSTFRsUHlVZkJwNWJvSkNSM1FVSg?oc=5"
+        }
+      ]
+    },
     {
       "sector": "IT/반도체",
       "total_count": 16,
@@ -89,36 +107,18 @@
         {
           "topic": "반도체/AI",
           "count": 16,
-          "title": "루비오 \"엔비디아, 반도체 중국 유출 조사 협조\" - 연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1MElBN2RwS1JadG5ROWYxNnFZWEZ0SXM1QVRaeWs2b3lxNTQ1MVlyZ0FxN1B4R0RsRk9pOFMtWXhZcWxRdVVWRC1xdVNBZEFVeHdZV1Q5UTFrdlNlWUlzMmZxNVhrNEU?oc=5"
-        }
-      ]
-    },
-    {
-      "sector": "매크로",
-      "total_count": 16,
-      "topics": [
-        {
-          "topic": "금리/연준",
-          "count": 9,
-          "title": "[채권/외환] 美 국채 금리 급등…10년물 5% 돌파, 달러 21개월 만에 최고 - 뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJMWZvczhNTk1Ta3VrU2pPMGlHXzBTdG50Q3BhUTlMNExwRWZDWWU0YVpBTDhETENnWWl0SU5zWEtSY2tRNmc2VFNHMWRYeTZhS1hua1diTFNqOFdx?oc=5"
-        },
-        {
-          "topic": "인플레이션",
-          "count": 7,
-          "title": "베네수 월간 암호화폐 거래액 10억달러 넘어…인플레이션 여파 - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TaEY1cEowWWpTbjhWUTJOMGZaMVFlUHJ4WEpsczZSOGhNdVpnMmllUmJQN1V4aWNKX2Jnc1p3NEFuUmtKejVkTHhuZG81bUE0WVJVV0FVams5TEnSAWBBVV95cUxPcExEQmVkUUlFTUdMNWdNSzI5cUFheENMa01wZmJiRzJFSW5rMlF2N1labEJBZGxwZnJfU0toNmc3X1h6d3pnbDFHNUQ2bG42cTJpN3Z0NmcwdzMzMGZJZ1k?oc=5"
+          "title": "한·대만 50차 경제협력위원회…AI·반도체 공급망 협력 논의 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KMWhiQVZVOFNEQmtIQjR1T252czI1Mnp4emFfZWZIa2UwUUE5bWk3ZUxnSmpiclI2T2NtWVdiRC10cDRPSU1BMUpBcTh3a0wteDZ2T0dNeXBVQkXSAWBBVV95cUxQZFRnM3RSRHc4TkpWTWZOMGRETkJrWmtIMms2U1Y0S1NZeWFiME9fOTFQM3hYVGx2YTZSTnFmaE1RcmVSRFoyUXRyNGlwU3ltakY1RUVWOE9VX3JUSTBjTGU?oc=5"
         }
       ]
     },
     {
       "sector": "지수/시장",
-      "total_count": 12,
+      "total_count": 14,
       "topics": [
         {
           "topic": "미국지수",
-          "count": 12,
+          "count": 14,
           "title": "AI주 반등에 나스닥100 1.7%↑…美 국채금리 5% 돌파 [월가 업&다운] - 한국경제",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrdVM0cEs2OWpBbk9LRnpWY3hXbUc4OTFLaTZDTlZ0N3RIaU9zMmg5TVFtRE9UZVlIelBac0pLLVhJazVhdzcxb2l6NVgxaVhkbkU1amxmeWVSUQ?oc=5"
         }
@@ -126,13 +126,13 @@
     },
     {
       "sector": "정책/테마",
-      "total_count": 11,
+      "total_count": 13,
       "topics": [
         {
           "topic": "정책/테마",
-          "count": 11,
-          "title": "반도체·이차전지부터 설탕·커피까지…내년 88개 품목 할당관세 - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmYnA1Y3NNYmZEdlc3SFEwTnE0cURGLTBacjh5cVoxdjRhWVJ2WWlPalVaT1FfVkJ4Zkdmd1ZKZ24tRDVBQUhfZy1jM0lWQnp0aXAzaGlLVmwyajjSAWBBVV95cUxPV3RINjQ2c2RpbnhrSUdqa2dPMTFEeF9nclM1Nk9FaVJBbmhRMTFFb05FMGd0a3lXN3IwOTE2M211YlJReWVWR2pvUkFnYUNHTmd5UEZuX0dLcllxakwyR1I?oc=5"
+          "count": 13,
+          "title": "다시 불거진 ’25% 관세’ 위협…민관 공동 대응 - 연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TLVQwWUNaVTZZaDFHY0pDOHJsV3B3QlZ5T0hENmw5bXN3NGlldlY1dExDb09ya2w2ODQ1QXJMdFhLOUh5UFhfVmNpSER0ZUJ6eE1XVkhlTnk3NTA0V0FIcGd1WmI5SDA?oc=5"
         }
       ]
     }
