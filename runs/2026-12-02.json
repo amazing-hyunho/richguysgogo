@@ -1,0 +1,668 @@
+{
+  "generated_at": "2026-12-02T00:52:21.764703+00:00",
+  "market_date": "2026-12-02",
+  "snapshot": {
+    "korea_macro_context": {
+      "as_of": "2026-12-02T09:51:34.846339+09:00",
+      "available": 11,
+      "total": 12,
+      "summary": "경기 부정 · 심리 부정 · 생산·소비 부정 · 물가·고용·수출 긍정 / 물가는 별도 판단",
+      "groups": [
+        {
+          "name": "경기",
+          "tone": "부정",
+          "indicators": [
+            "kr_leading",
+            "kr_coincident"
+          ]
+        },
+        {
+          "name": "심리",
+          "tone": "부정",
+          "indicators": [
+            "kr_consumer_sentiment",
+            "kr_economic_sentiment"
+          ]
+        },
+        {
+          "name": "생산·소비",
+          "tone": "부정",
+          "indicators": [
+            "kr_utilization",
+            "kr_retail",
+            "kr_investment",
+            "kr_production"
+          ]
+        },
+        {
+          "name": "물가·고용·수출",
+          "tone": "긍정 / 물가는 별도 판단",
+          "indicators": [
+            "kr_ppi",
+            "kr_unemployment",
+            "kr_export_index"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "id": "kr_leading",
+          "name": "선행지수 순환변동치",
+          "group": "경기",
+          "unit": "지수",
+          "comparison": "delta",
+          "note": "전월 대비 상승은 경기 개선 신호로 해석합니다.",
+          "period": "202610",
+          "value": 103.7,
+          "change": -0.4,
+          "signal": "부정",
+          "change_unit": "p",
+          "collected_at": "2026-12-02T09:50:25.271236+09:00",
+          "source": "한국은행 ECOS"
+        },
+        {
+          "id": "kr_coincident",
+          "name": "동행지수 순환변동치",
+          "group": "경기",
+          "unit": "지수",
+          "comparison": "delta",
+          "note": "전월 대비 상승은 현재 경기 개선 신호로 해석합니다.",
+          "period": "202610",
+          "value": 101.8,
+          "change": -0.4,
+          "signal": "부정",
+          "change_unit": "p",
+          "collected_at": "2026-12-02T09:50:25.271236+09:00",
+          "source": "한국은행 ECOS"
+        },
+        {
+          "id": "kr_consumer_sentiment",
+          "name": "소비자심리지수",
+          "group": "심리",
+          "unit": "지수",
+          "comparison": "delta",
+          "note": "전월 대비 심리 개선·악화를 표시합니다. 100을 기준으로 한 수준 판단과는 별개입니다.",
+          "period": "202611",
+          "value": 103.1,
+          "change": -2.3,
+          "signal": "부정",
+          "change_unit": "p",
+          "collected_at": "2026-12-02T09:50:25.271236+09:00",
+          "source": "한국은행 ECOS"
+        },
+        {
+          "id": "kr_economic_sentiment",
+          "name": "경제심리지수",
+          "group": "심리",
+          "unit": "지수",
+          "comparison": "delta",
+          "note": "원계열입니다. 전월 변화에는 계절 요인이 포함될 수 있습니다.",
+          "period": "202611",
+          "value": 99.9,
+          "change": -0.9,
+          "signal": "부정",
+          "change_unit": "p",
+          "collected_at": "2026-12-02T09:50:25.271236+09:00",
+          "source": "한국은행 ECOS"
+        },
+        {
+          "id": "kr_utilization",
+          "name": "제조업 가동률지수",
+          "group": "생산·소비",
+          "unit": "2020=100",
+          "comparison": "mom",
+          "note": "계절조정 지수이며, 가동률(%) 자체가 아닙니다. 전월 증가를 개선 신호로 표시합니다.",
+          "period": "202610",
+          "value": 105.0,
+          "change": -2.8677,
+          "signal": "부정",
+          "change_unit": "%",
+          "collected_at": "2026-12-02T09:50:25.271236+09:00",
+          "source": "한국은행 ECOS"
+        },
+        {
+          "id": "kr_retail",
+          "name": "소매판매액지수",
+          "group": "생산·소비",
+          "unit": "2020=100",
+          "comparison": "mom",
+          "note": "계절조정 지수. 전월 증가를 소비 개선 신호로 표시합니다.",
+          "period": "202610",
+          "value": 100.4,
+          "change": -4.1985,
+          "signal": "부정",
+          "change_unit": "%",
+          "collected_at": "2026-12-02T09:50:25.271236+09:00",
+          "source": "한국은행 ECOS"
+        },
+        {
+          "id": "kr_investment",
+          "name": "설비투자지수",
+          "group": "생산·소비",
+          "unit": "2020=100",
+          "comparison": "mom",
+          "note": "계절조정 지수. 전월 증가를 투자 개선 신호로 표시합니다.",
+          "period": "202610",
+          "value": 136.3,
+          "change": -0.8727,
+          "signal": "부정",
+          "change_unit": "%",
+          "collected_at": "2026-12-02T09:50:25.271236+09:00",
+          "source": "한국은행 ECOS"
+        },
+        {
+          "id": "kr_production",
+          "name": "전산업생산지수",
+          "group": "생산·소비",
+          "unit": "2020=100",
+          "comparison": "mom",
+          "note": "농림어업 제외·계절조정 지수. 전월 증가를 생산 개선 신호로 표시합니다.",
+          "period": "202610",
+          "value": 120.3,
+          "change": -2.1155,
+          "signal": "부정",
+          "change_unit": "%",
+          "collected_at": "2026-12-02T09:50:25.271236+09:00",
+          "source": "한국은행 ECOS"
+        },
+        {
+          "id": "kr_ppi",
+          "name": "생산자물가지수",
+          "group": "물가·고용·수출",
+          "unit": "2020=100",
+          "comparison": "yoy",
+          "note": "전년 동월 대비 변화율입니다. 비용·수요 요인이 함께 작용하므로 긍정·부정을 단정하지 않습니다.",
+          "period": "202610",
+          "value": 129.66,
+          "change": 7.2102,
+          "signal": "맥락 확인",
+          "change_unit": "%",
+          "collected_at": "2026-12-02T09:50:25.271236+09:00",
+          "source": "한국은행 ECOS"
+        },
+        {
+          "id": "kr_unemployment",
+          "name": "실업률",
+          "group": "물가·고용·수출",
+          "unit": "%",
+          "comparison": "delta",
+          "note": "계절조정 실업률. 전월 대비 하락을 고용 개선 신호로 표시합니다.",
+          "period": "202610",
+          "value": 2.5,
+          "change": -0.1,
+          "signal": "긍정",
+          "change_unit": "%p",
+          "collected_at": "2026-12-02T09:50:25.271236+09:00",
+          "source": "한국은행 ECOS"
+        },
+        {
+          "id": "kr_export_index",
+          "name": "수출금액지수",
+          "group": "물가·고용·수출",
+          "unit": "2020=100",
+          "comparison": "yoy",
+          "note": "전년 동월 대비 증가를 개선 신호로 표시합니다. 통관 수출총액·수출물량과는 다른 지표입니다.",
+          "period": "202610",
+          "value": 276.25,
+          "change": 107.6131,
+          "signal": "긍정",
+          "change_unit": "%",
+          "collected_at": "2026-12-02T09:50:25.271236+09:00",
+          "source": "한국은행 ECOS"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "kr_cpi",
+          "name": "소비자물가지수",
+          "reason": "기준월 지연 또는 미래 자료"
+        }
+      ],
+      "guidance": "한국 월별 경제지표는 중기 경기 배경으로 반영하고 일별 시장·수급 신호와 구분한다. 각 근거의 기준월과 비교 기준을 명시하고 미국 지표와 혼동하지 않는다. 제외 지표는 판단 근거로 사용하지 않는다. 경기·생산·심리 지표의 상관관계를 고려해 개별 긍정/부정 개수를 매수·매도 점수로 합산하지 않는다. 물가는 방향만으로 호재·악재를 단정하지 않는다. 서로 상충하는 신호를 모두 설명하며 이 자료만으로 시장 전망이나 현금 비중을 확정하지 않는다."
+    },
+    "market_summary": {
+      "note": "KOSPI 3.26%, USD/KRW 1327.18. Headlines loaded. Flows loaded.",
+      "kospi_change_pct": 3.26,
+      "usdkrw": 1327.176888
+    },
+    "flow_summary": {
+      "note": "외국인 +7912억, 기관 -4450억, 개인 -4171억 | KOSPI(외 +7659, 기관 -4232, 개인 -4171) KOSDAQ(외 +253, 기관 -218, 개인 +0)",
+      "foreign_net": 7912.0,
+      "institution_net": -4450.0,
+      "retail_net": -4171.0
+    },
+    "korean_market_flow": {
+      "date": "2026-12-02",
+      "market": {
+        "KOSPI": {
+          "individual": -4171,
+          "foreign": 7659,
+          "institution": -4232
+        },
+        "KOSDAQ": {
+          "individual": 0,
+          "foreign": 253,
+          "institution": -218
+        }
+      }
+    },
+    "sector_moves": [
+      "n/a",
+      "n/a",
+      "n/a"
+    ],
+    "news_headlines": [
+      "[금리/연준] 美 국채금리 일제히 상승…10년물 5% 다시 돌파 - 연합뉴스",
+      "[반도체/AI] 한·대만 50차 경제협력위원회…AI·반도체 공급망 협력 논의 - 연합뉴스",
+      "[미국지수] AI주 반등에 나스닥100 1.7%↑…美 국채금리 5% 돌파 [월가 업&다운] - 한국경제",
+      "[환율/달러] AI 트레이드 복귀에 달러 강세⋯\"1330원 상회할 것\" [환율전망] - 이투데이",
+      "[정책/테마] 다시 불거진 ’25% 관세’ 위협…민관 공동 대응 - 연합뉴스TV"
+    ],
+    "watchlist": [
+      "SPY",
+      "QQQ",
+      "XLK"
+    ],
+    "markets": {
+      "kr": {
+        "kospi": 5456.65,
+        "kosdaq": 748.18,
+        "kospi_pct": 3.26,
+        "kosdaq_pct": 2.17
+      },
+      "us": {
+        "sp500": 7404.2,
+        "nasdaq": 24800.047,
+        "dow": 50935.33,
+        "sp500_pct": 0.8096962039448728,
+        "nasdaq_pct": 1.31066337238784,
+        "dow_pct": 0.21958246669419684
+      },
+      "fx": {
+        "usdkrw": 1327.176888,
+        "usdkrw_pct": -0.06775169755642894
+      },
+      "volatility": {
+        "vix": 19.260000228881836
+      }
+    },
+    "macro": {
+      "daily": {
+        "us10y": 5.053999900817871,
+        "us2y": 4.206999778747559,
+        "spread_2_10": 0.8470001220703125,
+        "us_3m_yield": 4.206999778747559,
+        "us_2y_yield": 4.74,
+        "us_10y_yield": 5.053999900817871,
+        "spread_10y_2y": 0.3139999008178709,
+        "spread_10y_3m": 0.8470001220703125,
+        "vix": 19.260000228881836,
+        "dxy": 104.72899627685547,
+        "usdkrw": 1327.3800048828125,
+        "vix3m": 20.780000686645508,
+        "vix_term_spread": 1.5200004577636719,
+        "oil_wti": 86.19000244140625,
+        "russell2000": 2766.056396484375,
+        "oil_brent": 91.81999969482422
+      },
+      "monthly": {
+        "unemployment_rate": 4.1,
+        "cpi_yoy": 4.080556369412025,
+        "core_cpi_yoy": 2.8696983820494015,
+        "pce_yoy": 3.844588778464675,
+        "pmi": null,
+        "retail_sales_mom": 0.21201735247515785,
+        "nfp_change": 165.0,
+        "wage_growth": 38.0,
+        "wage_level": 38.0,
+        "wage_yoy": 3.1207598371777445,
+        "export_yoy": 93.928578
+      },
+      "quarterly": {
+        "real_gdp": 24665.201,
+        "gdp_qoq_annualized": 4.3
+      },
+      "structural": {
+        "fed_funds_rate": 3.88,
+        "real_rate": 2.903999900817871,
+        "hy_oas": 3.6,
+        "ig_oas": 0.96,
+        "fed_balance_sheet": 6732044.0,
+        "tga_balance": 923563.0,
+        "boj_rate": 0.3
+      }
+    },
+    "phase_two_signals": {
+      "earnings_signal_score": 0.0,
+      "breadth_signal_score": 1.935,
+      "liquidity_signal_score": 2.376,
+      "note": "derived from headlines + markets + macro.daily + macro.structural"
+    },
+    "cumulative_context": {
+      "lookback_days": 20,
+      "sample_count": 20,
+      "kospi_5d_cum_pct": 15.316,
+      "kospi_20d_cum_pct": -2.556,
+      "kosdaq_5d_cum_pct": 14.302,
+      "kospi_abs_move_5d_avg": 3.063,
+      "usdkrw_5d_change_pct": -1.176,
+      "vix_5d_avg": 23.41,
+      "reversal_signal": false,
+      "note": "rolling_20d: kospi20d=-2.56%, vol20d=3.89, reversal=false"
+    }
+  },
+  "stances": [
+    {
+      "agent_name": "macro",
+      "core_claims": [
+        "한국 월별 지표는 경기·심리·생산·소비 모두 부정적이며 중기적으로 부담 요인입니다.",
+        "최근 5일간 KOSPI 급등과 외국인 순매수는 단기적으로 긍정적이지만, 월별 지표와 상충합니다.",
+        "중기 경기 부진 신호와 단기 강세 흐름이 혼재되어 방향성 확신은 어렵습니다."
+      ],
+      "korean_comment": "월별 지표와 단기 시장 흐름이 뚜렷하게 엇갈립니다.",
+      "raw_response": "{\n  \"agent_name\": \"MACRO pre-analysis agent\",\n  \"core_claims\": [\n    \"한국 월별 지표는 경기·심리·생산·소비 모두 부정적이며 중기적으로 부담 요인입니다.\",\n    \"최근 5일간 KOSPI 급등과 외국인 순매수는 단기적으로 긍정적이지만, 월별 지표와 상충합니다.\",\n    \"중기 경기 부진 신호와 단기 강세 흐름이 혼재되어 방향성 확신은 어렵습니다.\"\n  ],\n  \"korean_comment\": \"월별 지표와 단기 시장 흐름이 뚜렷하게 엇갈립니다.\",\n  \"regime_tag\": \"NEUTRAL\",\n  \"evidence_ids\": [\n    \"snapshot.korea_macro_context\",\n    \"snapshot.cumulative_context.kospi_5d_cum_pct\",\n    \"snapshot.cumulative_context.kospi_20d_cum_pct\",\n    \"snapshot.flow_summary.foreign_net\",\n    \"snapshot.market_summary.kospi_change_pct\"\n  ],\n  \"confidence\": \"MED\"\n}",
+      "regime_tag": "NEUTRAL",
+      "evidence_ids": [
+        "snapshot.korea_macro_context",
+        "snapshot.cumulative_context.kospi_5d_cum_pct",
+        "snapshot.cumulative_context.kospi_20d_cum_pct",
+        "snapshot.flow_summary.foreign_net",
+        "snapshot.market_summary.kospi_change_pct"
+      ],
+      "confidence": "MED"
+    },
+    {
+      "agent_name": "flow",
+      "core_claims": [
+        "외국인 대규모 순매수는 반도체/AI 기대와 달러/환율 안정(USD/KRW 하락) 영향이 결합된 결과입니다.",
+        "기관은 차익실현, 개인은 단기 급등에 따른 매도세로 대응하며, 외국인 매수세가 KOSPI에 집중되었습니다.",
+        "국내 변동성 직접 판단 제한적 (VKOSPI 미제공), 최근 5일간 KOSPI 급등세와 환율 하락이 지속되어 외국인 유입이 구조적으로 뒷받침되고 있습니다."
+      ],
+      "korean_comment": "외국인 매수 우위, 기관·개인 매도세로 수급 주도권이 외국인에 있습니다.",
+      "raw_response": "{\n  \"agent_name\": \"FLOW pre-analysis agent (Korean market investor behavior)\",\n  \"core_claims\": [\n    \"외국인 대규모 순매수는 반도체/AI 기대와 달러/환율 안정(USD/KRW 하락) 영향이 결합된 결과입니다.\",\n    \"기관은 차익실현, 개인은 단기 급등에 따른 매도세로 대응하며, 외국인 매수세가 KOSPI에 집중되었습니다.\",\n    \"국내 변동성 직접 판단 제한적 (VKOSPI 미제공), 최근 5일간 KOSPI 급등세와 환율 하락이 지속되어 외국인 유입이 구조적으로 뒷받침되고 있습니다.\"\n  ],\n  \"korean_comment\": \"외국인 매수 우위, 기관·개인 매도세로 수급 주도권이 외국인에 있습니다.\",\n  \"regime_tag\": \"RISK_ON\",\n  \"confidence\": \"HIGH\",\n  \"evidence_ids\": [\n    \"snapshot.flow_summary.note\",\n    \"snapshot.korean_market_flow\",\n    \"snapshot.market_summary.kospi_change_pct\",\n    \"snapshot.markets.fx.usdkrw\",\n    \"snapshot.cumulative_context.kospi_5d_cum_pct\",\n    \"snapshot.cumulative_context.kospi_20d_cum_pct\",\n    \"snapshot.cumulative_context.usdkrw_5d_change_pct\",\n    \"snapshot.news_headlines\",\n    \"snapshot.macro.daily.us10y\",\n    \"snapshot.cumulative_context.vix_5d_avg\"\n  ]\n}",
+      "regime_tag": "RISK_ON",
+      "evidence_ids": [
+        "snapshot.flow_summary.note",
+        "snapshot.korean_market_flow",
+        "snapshot.market_summary.kospi_change_pct",
+        "snapshot.markets.fx.usdkrw",
+        "snapshot.cumulative_context.kospi_5d_cum_pct",
+        "snapshot.cumulative_context.kospi_20d_cum_pct",
+        "snapshot.cumulative_context.usdkrw_5d_change_pct",
+        "snapshot.news_headlines",
+        "snapshot.macro.daily.us10y",
+        "snapshot.cumulative_context.vix_5d_avg"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "agent_name": "sector",
+      "core_claims": [
+        "KOSPI와 KOSDAQ이 5일간 15% 이상 급등하며 강한 반등세를 보임.",
+        "외국인 순매수와 시장 유동성 개선 신호가 뚜렷함.",
+        "중기적으로는 경기·소비·심리 지표가 부진해 단기 랠리의 지속성은 제한적."
+      ],
+      "korean_comment": "단기 강세와 중기 불확실성이 혼재된 구간입니다.",
+      "raw_response": "{\n  \"agent_name\": \"SECTOR\",\n  \"core_claims\": [\n    \"KOSPI와 KOSDAQ이 5일간 15% 이상 급등하며 강한 반등세를 보임.\",\n    \"외국인 순매수와 시장 유동성 개선 신호가 뚜렷함.\",\n    \"중기적으로는 경기·소비·심리 지표가 부진해 단기 랠리의 지속성은 제한적.\"\n  ],\n  \"korean_comment\": \"단기 강세와 중기 불확실성이 혼재된 구간입니다.\",\n  \"regime_tag\": \"NEUTRAL\",\n  \"evidence_ids\": [\n    \"snapshot.cumulative_context.kospi_5d_cum_pct\",\n    \"snapshot.cumulative_context.kospi_20d_cum_pct\",\n    \"snapshot.flow_summary.foreign_net\",\n    \"snapshot.phase_two_signals.liquidity_signal_score\",\n    \"snapshot.korea_macro_context\"\n  ],\n  \"confidence\": \"MED\"\n}",
+      "regime_tag": "NEUTRAL",
+      "evidence_ids": [
+        "snapshot.cumulative_context.kospi_5d_cum_pct",
+        "snapshot.cumulative_context.kospi_20d_cum_pct",
+        "snapshot.flow_summary.foreign_net",
+        "snapshot.phase_two_signals.liquidity_signal_score",
+        "snapshot.korea_macro_context"
+      ],
+      "confidence": "MED"
+    },
+    {
+      "agent_name": "risk",
+      "core_claims": [
+        "한국 경기 및 소비 지표는 부진 신호가 뚜렷함",
+        "최근 5일간 KOSPI 급등과 외국인 순매수 강함",
+        "중기적으론 경기 부진, 단기적으로는 강한 반등세"
+      ],
+      "korean_comment": "경기 부진에도 단기 반등세가 뚜렷합니다.",
+      "raw_response": "{\n  \"agent_name\": \"RISK pre-analysis agent\",\n  \"core_claims\": [\n    \"한국 경기 및 소비 지표는 부진 신호가 뚜렷함\",\n    \"최근 5일간 KOSPI 급등과 외국인 순매수 강함\",\n    \"중기적으론 경기 부진, 단기적으로는 강한 반등세\"\n  ],\n  \"korean_comment\": \"경기 부진에도 단기 반등세가 뚜렷합니다.\",\n  \"regime_tag\": \"NEUTRAL\",\n  \"evidence_ids\": [\n    \"snapshot.korea_macro_context\",\n    \"snapshot.cumulative_context.kospi_5d_cum_pct\",\n    \"snapshot.flow_summary.foreign_net\",\n    \"snapshot.cumulative_context.kospi_20d_cum_pct\",\n    \"snapshot.market_summary.kospi_change_pct\"\n  ],\n  \"confidence\": \"HIGH\"\n}",
+      "regime_tag": "NEUTRAL",
+      "evidence_ids": [
+        "snapshot.korea_macro_context",
+        "snapshot.cumulative_context.kospi_5d_cum_pct",
+        "snapshot.flow_summary.foreign_net",
+        "snapshot.cumulative_context.kospi_20d_cum_pct",
+        "snapshot.market_summary.kospi_change_pct"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "agent_name": "earnings",
+      "core_claims": [
+        "실적 모멘텀 신호는 부재하며, 추세적 상향 조정이 나타나지 않음.",
+        "단기 급등에도 불구하고 중기 실적 추정치 상향 근거 부족.",
+        "외국인 매수세는 있으나, 실적 기반의 지속성은 확인되지 않음."
+      ],
+      "korean_comment": "실적 추정치 상향 조정 신호가 뚜렷하지 않습니다.",
+      "raw_response": "{\n  \"agent_name\": \"EARNINGS-REVISION\",\n  \"core_claims\": [\n    \"실적 모멘텀 신호는 부재하며, 추세적 상향 조정이 나타나지 않음.\",\n    \"단기 급등에도 불구하고 중기 실적 추정치 상향 근거 부족.\",\n    \"외국인 매수세는 있으나, 실적 기반의 지속성은 확인되지 않음.\"\n  ],\n  \"korean_comment\": \"실적 추정치 상향 조정 신호가 뚜렷하지 않습니다.\",\n  \"regime_tag\": \"NEUTRAL\",\n  \"evidence_ids\": [\n    \"snapshot.phase_two_signals.earnings_signal_score\",\n    \"snapshot.cumulative_context.kospi_5d_cum_pct\",\n    \"snapshot.cumulative_context.kospi_20d_cum_pct\",\n    \"snapshot.flow_summary.foreign_net\",\n    \"snapshot.market_summary.note\"\n  ],\n  \"confidence\": \"MED\"\n}",
+      "regime_tag": "NEUTRAL",
+      "evidence_ids": [
+        "snapshot.phase_two_signals.earnings_signal_score",
+        "snapshot.cumulative_context.kospi_5d_cum_pct",
+        "snapshot.cumulative_context.kospi_20d_cum_pct",
+        "snapshot.flow_summary.foreign_net",
+        "snapshot.market_summary.note"
+      ],
+      "confidence": "MED"
+    },
+    {
+      "agent_name": "breadth",
+      "core_claims": [
+        "KOSPI와 KOSDAQ 모두 5일간 강한 상승세를 보임.",
+        "외국인 순매수와 시장 전반 확산이 뚜렷하게 나타남.",
+        "단기 반등 강도는 높으나 20일 누적은 아직 약세 구간."
+      ],
+      "korean_comment": "단기적으로 시장 확산이 강하게 나타나고 있습니다.",
+      "raw_response": "{\n  \"agent_name\": \"BREADTH/TECHNICAL\",\n  \"core_claims\": [\n    \"KOSPI와 KOSDAQ 모두 5일간 강한 상승세를 보임.\",\n    \"외국인 순매수와 시장 전반 확산이 뚜렷하게 나타남.\",\n    \"단기 반등 강도는 높으나 20일 누적은 아직 약세 구간.\"\n  ],\n  \"korean_comment\": \"단기적으로 시장 확산이 강하게 나타나고 있습니다.\",\n  \"regime_tag\": \"RISK_ON\",\n  \"evidence_ids\": [\n    \"snapshot.cumulative_context.kospi_5d_cum_pct\",\n    \"snapshot.cumulative_context.kospi_20d_cum_pct\",\n    \"snapshot.phase_two_signals.breadth_signal_score\",\n    \"snapshot.flow_summary.foreign_net\",\n    \"snapshot.markets.kr.kospi_pct\",\n    \"snapshot.markets.kr.kosdaq_pct\",\n    \"snapshot.cumulative_context.kospi_abs_move_5d_avg\"\n  ],\n  \"confidence\": \"HIGH\"\n}",
+      "regime_tag": "RISK_ON",
+      "evidence_ids": [
+        "snapshot.cumulative_context.kospi_5d_cum_pct",
+        "snapshot.cumulative_context.kospi_20d_cum_pct",
+        "snapshot.phase_two_signals.breadth_signal_score",
+        "snapshot.flow_summary.foreign_net",
+        "snapshot.markets.kr.kospi_pct",
+        "snapshot.markets.kr.kosdaq_pct",
+        "snapshot.cumulative_context.kospi_abs_move_5d_avg"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "agent_name": "liquidity",
+      "core_claims": [
+        "미국 국채금리 5% 재돌파와 달러 강세로 정책 민감 유동성 경계 필요.",
+        "VIX 19대, 5일 평균 23대 등 변동성은 여전히 높음.",
+        "외국인 순매수와 원화 강세에도 중기적 유동성 환경은 불안정."
+      ],
+      "korean_comment": "정책 금리와 달러, 변동성 모두 보수적 해석이 필요합니다.",
+      "raw_response": "{\n  \"agent_name\": \"LIQUIDITY/POLICY\",\n  \"core_claims\": [\n    \"미국 국채금리 5% 재돌파와 달러 강세로 정책 민감 유동성 경계 필요.\",\n    \"VIX 19대, 5일 평균 23대 등 변동성은 여전히 높음.\",\n    \"외국인 순매수와 원화 강세에도 중기적 유동성 환경은 불안정.\"\n  ],\n  \"korean_comment\": \"정책 금리와 달러, 변동성 모두 보수적 해석이 필요합니다.\",\n  \"regime_tag\": \"RISK_OFF\",\n  \"evidence_ids\": [\n    \"snapshot.macro.daily.us10y\",\n    \"snapshot.macro.daily.dxy\",\n    \"snapshot.macro.daily.vix\",\n    \"snapshot.cumulative_context.vix_5d_avg\",\n    \"snapshot.cumulative_context.kospi_5d_cum_pct\",\n    \"snapshot.cumulative_context.usdkrw_5d_change_pct\",\n    \"snapshot.flow_summary.foreign_net\",\n    \"snapshot.market_summary.usdkrw\",\n    \"snapshot.news_headlines\"\n  ],\n  \"confidence\": \"HIGH\"\n}",
+      "regime_tag": "RISK_OFF",
+      "evidence_ids": [
+        "snapshot.macro.daily.us10y",
+        "snapshot.macro.daily.dxy",
+        "snapshot.macro.daily.vix",
+        "snapshot.cumulative_context.vix_5d_avg",
+        "snapshot.cumulative_context.kospi_5d_cum_pct",
+        "snapshot.cumulative_context.usdkrw_5d_change_pct",
+        "snapshot.flow_summary.foreign_net",
+        "snapshot.market_summary.usdkrw",
+        "snapshot.news_headlines"
+      ],
+      "confidence": "HIGH"
+    }
+  ],
+  "debate_round": {
+    "round_index": 1,
+    "facilitator_note": "오늘은 7명 중 7명이 숫자 지표를 직접 언급했습니다. 분위기는 급하게 베팅하기보다, 근거를 확인하고 천천히 가자는 쪽으로 모였습니다.",
+    "minutes": [
+      {
+        "speaker": "macro",
+        "speaker_label": "매크로 담당자",
+        "summary": "저는 매크로 담당자 입장에서 '월별 지표와 단기 시장 흐름이 뚜렷하게 엇갈립니다.' 의견을 유지합니다. 근거 숫자는 foreign_net=+7912억, kospi_change_pct=+3.26%입니다. 결론은 성급하게 방향 바꾸지 말고, 근거 확인 후 대응하자는 쪽입니다.",
+        "references": [
+          "snapshot.korea_macro_context",
+          "snapshot.cumulative_context.kospi_5d_cum_pct",
+          "snapshot.cumulative_context.kospi_20d_cum_pct",
+          "snapshot.flow_summary.foreign_net",
+          "snapshot.market_summary.kospi_change_pct"
+        ],
+        "internal_regime_tag": "NEUTRAL"
+      },
+      {
+        "speaker": "flow",
+        "speaker_label": "수급 담당자",
+        "summary": "저는 수급 담당자 입장에서 '외국인 매수 우위, 기관·개인 매도세로 수급 주도권이 외국인에 있습니다.' 의견을 유지합니다. 근거 숫자는 kospi_change_pct=+3.26%입니다. 결론은 성급하게 방향 바꾸지 말고, 근거 확인 후 대응하자는 쪽입니다.",
+        "references": [
+          "snapshot.flow_summary.note",
+          "snapshot.korean_market_flow",
+          "snapshot.market_summary.kospi_change_pct",
+          "snapshot.markets.fx.usdkrw",
+          "snapshot.cumulative_context.kospi_5d_cum_pct",
+          "snapshot.cumulative_context.kospi_20d_cum_pct",
+          "snapshot.cumulative_context.usdkrw_5d_change_pct",
+          "snapshot.news_headlines"
+        ],
+        "internal_regime_tag": "RISK_ON"
+      },
+      {
+        "speaker": "sector",
+        "speaker_label": "섹터 담당자",
+        "summary": "저는 섹터 담당자 입장에서 '단기 강세와 중기 불확실성이 혼재된 구간입니다.' 의견을 유지합니다. 근거 숫자는 foreign_net=+7912억입니다. 결론은 성급하게 방향 바꾸지 말고, 근거 확인 후 대응하자는 쪽입니다.",
+        "references": [
+          "snapshot.cumulative_context.kospi_5d_cum_pct",
+          "snapshot.cumulative_context.kospi_20d_cum_pct",
+          "snapshot.flow_summary.foreign_net",
+          "snapshot.phase_two_signals.liquidity_signal_score",
+          "snapshot.korea_macro_context"
+        ],
+        "internal_regime_tag": "NEUTRAL"
+      },
+      {
+        "speaker": "risk",
+        "speaker_label": "리스크 담당자",
+        "summary": "저는 리스크 담당자 입장에서 '경기 부진에도 단기 반등세가 뚜렷합니다.' 의견을 유지합니다. 근거 숫자는 foreign_net=+7912억, kospi_change_pct=+3.26%입니다. 결론은 성급하게 방향 바꾸지 말고, 근거 확인 후 대응하자는 쪽입니다.",
+        "references": [
+          "snapshot.korea_macro_context",
+          "snapshot.cumulative_context.kospi_5d_cum_pct",
+          "snapshot.flow_summary.foreign_net",
+          "snapshot.cumulative_context.kospi_20d_cum_pct",
+          "snapshot.market_summary.kospi_change_pct"
+        ],
+        "internal_regime_tag": "NEUTRAL"
+      },
+      {
+        "speaker": "earnings",
+        "speaker_label": "이익모멘텀 담당자",
+        "summary": "저는 이익모멘텀 담당자 입장에서 '실적 추정치 상향 조정 신호가 뚜렷하지 않습니다.' 의견을 유지합니다. 근거 숫자는 foreign_net=+7912억입니다. 결론은 성급하게 방향 바꾸지 말고, 근거 확인 후 대응하자는 쪽입니다.",
+        "references": [
+          "snapshot.phase_two_signals.earnings_signal_score",
+          "snapshot.cumulative_context.kospi_5d_cum_pct",
+          "snapshot.cumulative_context.kospi_20d_cum_pct",
+          "snapshot.flow_summary.foreign_net",
+          "snapshot.market_summary.note"
+        ],
+        "internal_regime_tag": "NEUTRAL"
+      },
+      {
+        "speaker": "breadth",
+        "speaker_label": "브레드스 담당자",
+        "summary": "저는 브레드스 담당자 입장에서 '단기적으로 시장 확산이 강하게 나타나고 있습니다.' 의견을 유지합니다. 근거 숫자는 foreign_net=+7912억입니다. 결론은 성급하게 방향 바꾸지 말고, 근거 확인 후 대응하자는 쪽입니다.",
+        "references": [
+          "snapshot.cumulative_context.kospi_5d_cum_pct",
+          "snapshot.cumulative_context.kospi_20d_cum_pct",
+          "snapshot.phase_two_signals.breadth_signal_score",
+          "snapshot.flow_summary.foreign_net",
+          "snapshot.markets.kr.kospi_pct",
+          "snapshot.markets.kr.kosdaq_pct",
+          "snapshot.cumulative_context.kospi_abs_move_5d_avg"
+        ],
+        "internal_regime_tag": "RISK_ON"
+      },
+      {
+        "speaker": "liquidity",
+        "speaker_label": "유동성 담당자",
+        "summary": "저는 유동성 담당자 입장에서 '정책 금리와 달러, 변동성 모두 보수적 해석이 필요합니다.' 의견을 유지합니다. 근거 숫자는 dxy=104.73, foreign_net=+7912억입니다. 결론은 성급하게 방향 바꾸지 말고, 근거 확인 후 대응하자는 쪽입니다.",
+        "references": [
+          "snapshot.macro.daily.us10y",
+          "snapshot.macro.daily.dxy",
+          "snapshot.macro.daily.vix",
+          "snapshot.cumulative_context.vix_5d_avg",
+          "snapshot.cumulative_context.kospi_5d_cum_pct",
+          "snapshot.cumulative_context.usdkrw_5d_change_pct",
+          "snapshot.flow_summary.foreign_net",
+          "snapshot.market_summary.usdkrw"
+        ],
+        "internal_regime_tag": "RISK_OFF"
+      }
+    ],
+    "round_conclusion": "의장 정리: 오늘 다수 의견은 중립입니다. 근거는 KOSPI +3.26%, USD/KRW 1327.18(-0.07%), VIX 19.3, 외국인 +7912억이고, 뉴스는 반등·회복 기대가 섞인 완화 톤입니다. 따라서 중립 비중을 유지하면서 확인된 시그널에서만 선별 대응합니다."
+  },
+  "committee_result": {
+    "consensus": "외국인 주도의 단기 위험선호가 강화됐지만, 금리와 국내 월별 경기지표 부담을 감안하면 추격보다 선별 대응이 적절한 중립 국면입니다.",
+    "key_points": [
+      {
+        "point": "KOSPI는 5,456.65로 3.26%, KOSDAQ은 748.18로 2.17% 상승했고 외국인이 7,912억원 순매수하며 반등을 주도했습니다.",
+        "sources": [
+          "핵심 시장지표",
+          "국내 수급 데이터"
+        ]
+      },
+      {
+        "point": "KOSPI 5일 누적 상승률은 15.316%지만 20일 누적은 -2.556%여서, 강한 단기 반등을 중기 추세 전환으로 단정하기 어렵습니다.",
+        "sources": [
+          "누적 시장지표"
+        ]
+      },
+      {
+        "point": "10~11월 국내 경기·심리·생산·소비 지표는 전월 대비 악화한 반면 고용과 수출금액지수는 개선돼 월별 매크로 신호가 엇갈립니다.",
+        "sources": [
+          "한국 월별 거시지표"
+        ]
+      }
+    ],
+    "disagreements": [
+      {
+        "topic": "단기 반등의 성격",
+        "majority": "매크로·섹터·리스크·이익모멘텀 담당자는 단기 강세와 중기 불확실성이 공존하는 중립 국면으로 판단했습니다.",
+        "minority": "수급 및 브레드스 담당자는 외국인 매수와 양 시장 상승을 근거로 단기 위험선호를 강조했습니다.",
+        "minority_agents": [
+          "flow",
+          "breadth"
+        ],
+        "why_it_matters": "추격 매수 여부와 단기 주식 노출 확대 속도를 결정하는 핵심 쟁점입니다."
+      },
+      {
+        "topic": "유동성 환경",
+        "majority": "다수는 원화 강세와 외국인 순매수를 단기 완충 요인으로 평가했습니다.",
+        "minority": "유동성 담당자는 미국 10년물 5.054%, 달러지수 104.729와 높은 변동성을 근거로 위험회피 가능성을 경고했습니다.",
+        "minority_agents": [
+          "liquidity"
+        ],
+        "why_it_matters": "고금리가 AI·성장주 반등의 밸류에이션 지속성을 제한할 수 있습니다."
+      }
+    ],
+    "ops_guidance": [
+      {
+        "level": "OK",
+        "text": "외국인 수급이 확인되는 AI·반도체 관련 영역을 선별적으로 관찰합니다."
+      },
+      {
+        "level": "CAUTION",
+        "text": "5일 급등 이후에는 분할 대응하고 미국 금리와 USD/KRW의 동반 반등 여부를 점검합니다."
+      },
+      {
+        "level": "AVOID",
+        "text": "월별 경기지표만으로 오늘의 상승을 부정하거나, 하루 외국인 매수만으로 중기 추세 전환을 확정하지 않습니다."
+      }
+    ],
+    "sugeup_narrative": "## 외국인이 끌어올린 12월 2일 반등\n\nKOSPI는 5,456.65로 3.26%, KOSDAQ은 748.18로 2.17% 상승했다. USD/KRW는 1,327.176888원으로 0.0678% 하락했고 VIX는 19.26이었다. 외국인은 7,912억원 순매수한 반면 기관은 4,450억원, 개인은 4,171억원 순매도했다. 특히 KOSPI에서 외국인이 7,659억원을 사들이며 상승의 주도권을 확보했다.\n\n다만 KOSPI 5일 누적 상승률이 15.316%인 데 비해 20일 누적은 -2.556%다. 최근 5일 평균 절대 등락률도 3.063%이고 VIX 5일 평균은 23.41이어서, 오늘의 강세는 뚜렷하지만 중기 추세 회복으로 단정할 단계는 아니다.\n\n## AI 기대와 환율 안정이 만든 수급 우위\n\n외국인 매수는 미국 AI주 반등과 국내 반도체 공급망 기대, 원화의 단기 강세가 결합된 결과로 해석된다. [AI주 반등에 나스닥100 1.7%↑…미 국채금리 5% 돌파](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrdVM0cEs2OWpBbk9LRnpWY3hXbUc4OTFLaTZDTlZ0N3RIaU9zMmg5TVFtRE9UZVlIelBac0pLLVhJazVhdzcxb2l6NVgxaVhkbkU1amxmeWVSUQ?oc=5)라는 위험선호 재료와 [한·대만 AI·반도체 공급망 협력 논의](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KMWhiQVZVOFNEQmtIQjR1T252czI1Mnp4emFfZWZIa2UwUUE5bWk3ZUxnSmpiclI2T2NtWVdiRC10cDRPSU1BMUpBcTh3a0wteDZ2T0dNeXBVQkXSAWBBVV95cUxQZFRnM3RSRHc4TkpWTWZOMGRETkJrWmtIMms2U1Y0S1NZeWFiME9fOTFQM3hYVGx2YTZSTnFmaE1RcmVSRFoyUXRyNGlwU3ltakY1RUVWOE9VX3JUSTBjTGU?oc=5)가 매수 명분을 제공했다.\n\n반면 기관과 개인의 동반 매도는 5일 급등 이후 차익실현 성격으로 볼 수 있다. 수급 담당자와 브레드스 담당자는 단기 위험선호를 강조했지만, 이익모멘텀 담당자는 실적 추정치 상향 근거가 확인되지 않았다고 지적했다.\n\n## 날짜별 핵심 이슈: 금리·AI·국내 경기\n\n1. **금리:** 미국 10년물은 5.054%로, [미 국채금리 5% 재돌파](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ReWsxd0xTb3BIWVhlRDFPVWc4OTBvUXROY21hZHhhM0VLeDRlQnRsQzZEdUQ5YnlvamFiZlNEcU5ERFNOUHphejJLNjktcGEyOG5HZG40bFBicFXSAWBBVV95cUxOTnhyclFwcll4SlUxQ1lhS1hUVXVwSHhOdVlrMzY0cGdQRWJRXzZ6ZFA3UWRZang2ZnpyUlZvZ2ZJcTRVaWQ4bzQxOGYyZjRYYzVkTmtMRDZMUDVfb0FuTWk?oc=5)는 성장주 반등과 충돌하는 위험 요인이다.\n2. **환율:** 달러 강세 전망과 달리 오늘 USD/KRW는 하락했고, 5일 변화율도 -1.176%다. 뉴스 방향과 국내 일일 환율 신호가 엇갈린다.\n3. **국내 매크로:** 10월 선행·동행지수 순환변동치는 각각 전월 대비 0.4포인트 하락했고, 소매판매는 전월 대비 4.1985% 감소했다. 11월 소비자심리도 전월 대비 2.3포인트 낮아졌다. 반면 10월 계절조정 실업률은 2.5%로 전월보다 0.1%포인트 하락했고 수출금액지수는 전년 동월 대비 107.6131% 상승했다. 생산자물가는 전년 동월 대비 7.2102% 올라 비용과 수요 요인을 별도로 확인해야 한다. 이는 중기 배경이며 오늘 주가 움직임과 동일시할 수 없다.\n\n## 다음 확인 조건과 무효화 기준\n\n단기적으로는 외국인 매수 지속, USD/KRW 안정, 미국 10년물의 추가 상승 여부가 핵심이다. 주간 연구 의제인 광 I/O·실리콘 포토닉스도 오늘의 AI 뉴스와 연결되지만 현재 매매 신호가 아니라 기술 검증과 채택을 추적하는 중기 과제다.\n\n오늘의 ‘외국인 주도 단기 강세·중기 중립’ 판단은 **외국인이 순매도로 전환하고 USD/KRW 상승이 동반될 경우 무효화**된다.",
+    "analysis_status": "complete",
+    "analysis_note": null
+  }
+}
