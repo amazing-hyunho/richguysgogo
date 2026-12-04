@@ -1,0 +1,55 @@
+{
+  "consensus": "Committee supports risk-on positioning with disciplined risk controls.",
+  "key_points": [
+    {
+      "point": "Majority regime tag: RISK_ON.",
+      "sources": [
+        "regime_tuner"
+      ]
+    },
+    {
+      "point": "KOSPI는 5,662.90으로 2.71% 상승했고 외국인이 4,450억원 순매수한 반면 기관과 개인은 각각 3,967억원, 980억원 순매도했다.",
+      "sources": [
+        "flow_data",
+        "market_data"
+      ]
+    },
+    {
+      "point": "원/달러는 1,319.70원으로 0.21% 하락하고 VIX는 18.46으로 5일 평균 20.54보다 낮아 단기 위험선호를 뒷받침했다.",
+      "sources": [
+        "macro_daily",
+        "market_data"
+      ]
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "강한 수급을 즉시 위험선호 추세로 해석할지 여부",
+      "majority": "중립 유지: 외국인 매수와 원화 강세는 긍정적이나 최근 5일 KOSPI 14.53% 상승 및 국내 월별 경기 둔화와의 충돌을 고려해 추격은 신중해야 한다.",
+      "minority": "위험선호 강화: 외국인 순매수, 낮아진 VIX, 반전 신호 부재를 근거로 상승 확산이 이어질 수 있다.",
+      "minority_agents": [
+        "flow",
+        "breadth",
+        "liquidity"
+      ],
+      "why_it_matters": "수급 주도 랠리의 지속성과 단기 과열 위험을 가르는 판단이며, 외국인 매수 지속 여부와 환율·변동성 변화가 핵심 확인 변수다."
+    }
+  ],
+  "ops_guidance": [
+    {
+      "level": "OK",
+      "text": "Lean into confirmed momentum leaders."
+    },
+    {
+      "level": "CAUTION",
+      "text": "Size positions with volatility limits."
+    },
+    {
+      "level": "AVOID",
+      "text": "Avoid chasing overstretched breakouts."
+    }
+  ],
+  "sugeup_narrative": "## 외국인 매수로 KOSPI 급등, 코스닥은 상대 부진\n\nKOSPI는 5,662.90으로 2.71% 상승한 반면 KOSDAQ은 753.45로 0.41% 하락했다. 전체 수급은 외국인 4,450억원 순매수, 기관 3,967억원·개인 980억원 순매도였다. 원/달러는 1,319.70원으로 0.21% 하락했고 VIX는 18.46으로 5일 평균 20.54보다 낮다. 위험선호 환경은 우호적이지만 KOSPI는 최근 5일 14.53%, 20일 12.58% 올라 단일 일자 강세만으로 추가 상승을 단정하기 어렵다.\n\n## KOSPI로 쏠린 외국인, KOSDAQ은 개인이 받았다\n\n외국인은 KOSPI에서 5,376억원을 순매수했으나 KOSDAQ에서는 926억원 순매도했다. 기관도 KOSPI 2,771억원, KOSDAQ 1,196억원을 팔았다. 반면 개인은 KOSPI 3,199억원 순매도와 KOSDAQ 2,219억원 순매수로 엇갈렸다. 즉 오늘 상승은 시장 전반의 동일한 매수보다 외국인의 대형주 중심 매수가 주도한 구조다. 수급 담당자 `flow`와 유동성 담당자 `liquidity`는 원화 강세·낮아진 변동성과 AI 기대를 강세 근거로 제시했지만, 이익모멘텀 담당자 `earnings`는 실적 추정치 상향 근거가 뚜렷하지 않다고 지적했다.\n\n## 12월 4일 이슈: AI 기대와 금리·정책 불확실성의 공존\n\n1. 반도체·AI 뉴스가 위험선호의 핵심 키워드다. [반도체주 강세에 국내 증시 기대, 미 고용지표는 변수](https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzSHFPM1ZXN1U4ZG1aQmFpa3M2X3hyNWJOaXpJU0ZfazBhSmJwUnBCYXp1cmhNSzR3cnA0MURnUnYxcGtfdnpOWTV1UUxMSVlPd1pMN2Y1QWFSYkVL?oc=5)는 국내 증시 기대와 고용 변수의 공존을 보여준다. 다만 [엔비디아칩 관련 안보 위협 보도](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aRFdFUm5odkl2U01sd0M4b1ZiU0NGZmdwa2dBUlE4blFVV214VHp6ajlUZGI3cWFLOVRtLUtfa3QwakduOGxzd0ZMcXFobGQzTlRiTGUzUGpIUE9KWXo4aS1HRVFWMWM?oc=5)는 기술·정책 리스크도 남긴다.\n2. 금리와 정책은 변동성 요인이다. [금리 인하 필요성을 언급한 보도](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YQmd6T0Jsd1ZSeVpkd1RlTFp2NXJyRGxzM0FYb3FmTzFKQ2pUc1Jkd2JEMXRhX2NadG9mNVZrOG52eGxNNDVkdFdTalpaS3VDdXE0Sy05aC1hMGZwd05VZNIBeEFVX3lxTE5UUkc1WUg1ei1hak5IRVotOHNFczJzajQ4aVZRckJHT0xZc0lRbFdFcjVBUTNFdEF3aWNNZEFZWGQ5V3NRR190ZmpVOG1rVDNvODJ6NEt5dnR5bmNTMG5DdWpYc2l2RWhYRlA5VExQUUtRRGYzb0dueQ?oc=5)와 [글로벌 관세 환급 소송 보도](https://news.google.com/rss/articles/CBMic0FVX3lxTE1HVks4SUh6MHpGM0VIbXptSVNVZDg4QTU2SWVlN25kTzhTZXFJU3NjMWlVcjFGektFZHdxUTlvLVVMTlpFaTlZdVRpVzJQT3c2S1dZNnRvRjJoWnFieFFKUVlpejBtZ0NBWDEzaWZtdzluLVk?oc=5)는 금리·통상 경로의 불확실성을 높인다.\n\n## 월별 국내 경기 배경과 다음 확인선\n\n한국 월별 지표는 일별 수급과 구분해야 한다. 10월 선행·동행지수 순환변동치는 각각 전월 대비 0.4p 하락했고, 가동률·소매판매·설비투자·전산업생산도 전월 대비 하락했다. 11월 소비자심리지수는 전월 대비 2.3p, 경제심리지수는 0.9p 낮아졌다. 반면 10월 실업률은 전월 대비 0.1%p 하락했고 수출금액지수는 전년 동월 대비 증가했다. 11월 CPI 2.73%, 10월 PPI 7.21%의 상승률은 방향만으로 호재·악재를 단정할 수 없다.\n\n따라서 당일 강세의 유지 조건은 외국인의 KOSPI 순매수 지속, 원/달러 안정, VIX의 낮은 수준 유지다. 반대로 외국인 매수가 약화되면서 원/달러가 반등하거나 변동성이 높아질 경우, 국내 경기·심리 둔화와 맞물려 오늘의 수급 주도 강세라는 판단은 무효화된다.",
+  "analysis_status": "complete",
+  "analysis_note": null
+}

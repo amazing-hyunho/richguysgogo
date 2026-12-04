@@ -1,0 +1,65 @@
+{
+  "consensus": "기관·외국인 동반 순매수와 원화 강세가 단기 위험선호를 지지하나, 10~11월 국내 경기·심리·생산 지표의 동반 둔화와 최근 급등 부담으로 중립적 선별 대응이 적절한 장세입니다.",
+  "key_points": [
+    {
+      "point": "KOSPI는 5,395.05로 0.76%, KOSDAQ은 744.99로 1.75% 상승했고, 기관 +1,176억원·외국인 +292억원 순매수에 개인은 -1,916억원 순매도했다.",
+      "sources": [
+        "flow_data",
+        "market_data"
+      ]
+    },
+    {
+      "point": "원·달러는 1,326.77원으로 0.26% 하락했고 VIX는 18.38로 5일 평균 21.70보다 낮아 단기 유동성 여건은 개선됐다. 다만 KOSPI 5일 누적 +13.75%로 추격 매수 부담이 크다.",
+      "sources": [
+        "market_data",
+        "cumulative_context",
+        "macro_daily"
+      ]
+    },
+    {
+      "point": "국내 월별 지표는 10월 선행·동행지수와 생산·소비가 전월 대비 약화되고 11월 심리도 하락했다. 고용·수출은 긍정적이나, 이는 일중 주가 움직임과 구분해야 한다.",
+      "sources": [
+        "korea_macro_context",
+        "macro_monthly"
+      ]
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "단기 위험선호의 지속성",
+      "majority": "중립 유지: 수급과 환율은 우호적이지만 중기 경기 둔화 및 단기 급등을 확인할 필요가 있다.",
+      "minority": "시장 확산과 동반 순매수를 근거로 단기 위험선호 국면으로 더 적극 해석한다.",
+      "minority_agents": [
+        "breadth"
+      ],
+      "why_it_matters": "KOSPI 5일 누적 상승률이 +13.75%인 상황에서 추가 상승은 수급 지속 여부에 민감하며, 월별 실물·심리 둔화가 재평가되면 변동성이 확대될 수 있다."
+    },
+    {
+      "topic": "AI 관련 모멘텀의 해석",
+      "majority": "AI 기대는 시장의 관심 축이나 해외 AI주 약세와 금리 경계가 있어 실적·수요 확인 전에는 선별 접근이 필요하다.",
+      "minority": "단기 수급 개선과 지수 상승을 AI·반도체 기대의 긍정적 전개로 본다.",
+      "minority_agents": [
+        "sector",
+        "flow"
+      ],
+      "why_it_matters": "뉴스상 AI 데이터센터의 장기 고객 확보 경쟁과 뉴욕 AI주 약세가 함께 제기돼, 테마 기대만으로 국내 위험자산 강세를 단정하기 어렵다."
+    }
+  ],
+  "ops_guidance": [
+    {
+      "level": "OK",
+      "text": "기관·외국인 동반 순매수와 원화 강세가 유지되는 종목군은 분할 대응한다."
+    },
+    {
+      "level": "CAUTION",
+      "text": "KOSPI 5일 누적 +13.75% 급등 구간이므로 추격 매수보다 수급 지속성과 AI 수요 확인을 우선한다."
+    },
+    {
+      "level": "AVOID",
+      "text": "월별 생산·소비·심리 둔화와 무관하게 지수 상승만을 근거로 고변동 테마 비중을 확대하는 전략은 피한다."
+    }
+  ],
+  "sugeup_narrative": "## 기관 주도 반등, 개인 차익실현이 맞선 장세\n\nKOSPI는 5,395.05로 0.76% 상승했고 KOSDAQ은 744.99로 1.75% 올랐다. KOSPI와 KOSDAQ을 합산한 수급은 기관 +1,176억원, 외국인 +292억원, 개인 -1,916억원이다. 원·달러 환율은 1,326.77원으로 0.26% 하락했고 VIX는 18.38로 5일 평균 21.70을 밑돌았다. 위험선호 여건은 개선됐지만, KOSPI의 5일 누적 상승률이 +13.75%인 만큼 당일 반등을 곧바로 추세 강화로 단정하기는 이르다.\n\n## KOSPI는 기관, KOSDAQ은 외국인 유입이 핵심\n\n수급의 중심은 기관이었다. 기관은 KOSPI에서 +1,080억원, KOSDAQ에서 +96억원을 순매수했고, 외국인은 KOSPI +91억원보다 KOSDAQ +201억원을 더 많이 샀다. 반대로 개인은 KOSPI -1,558억원, KOSDAQ -358억원으로 차익실현 우위였다. 이는 단기 유동성 개선 속에서 기관이 대형주, 외국인이 상대적으로 KOSDAQ에도 자금을 배분한 구도다. 다만 개인 매도가 상승을 훼손했다기보다 최근 급등 구간의 매물 소화로 해석하는 편이 타당하다. 매크로·리스크·유동성 담당자는 이를 단기 강세와 중기 불확실성이 공존하는 중립 국면으로 평가했고, 브레드스 담당자만 시장 확산을 근거로 위험선호 강화를 주장했다.\n\n## 12월 3일 핵심 변수: AI·금리·환율의 교차점\n\n첫째, AI는 관심의 중심이지만 방향은 일방적이지 않다. [AI 데이터센터의 장기 고객 유치 경쟁](https://news.google.com/rss/articles/CBMijwFBVV95cUxNTTlDS2VpdFdrU1M2YTh5WF9sWGNJOWVIX2Yxd2otWlZTb2NkcUZieHF5dWRFTG4zdlNMVDFuQllWNzQ5ZTFQRXR5Um1JaXlLbjJ6QVlQX3BpRmhPOTFMcXkyQzVhNjNjMl9QaGZSeVExRTlPaXZCTEZQNGlBTDl0OXFMNWJza3AxUGpZYWhYcw?oc=5)은 AI 투자 이후 실제 수요 확보가 관건임을 보여준다. 동시에 [뉴욕증시의 AI주 약세와 혼조](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VMkhuM2w2eVpGN1JQV3dLalc0R2VRb0hVZ3dPQTNyTk54Tk16djhBcjdDU2RpUEI0M19QMzlTSk1GeWo0amd6Nk5vanF0eDc2b3NRcVVGVWFKaFQxcXFZZ2pHcVU?oc=5)는 국내 관련주에도 변동성 요인이 될 수 있다.\n\n둘째, 환율은 외국인 수급에 우호적이었지만 금리 경계는 남아 있다. 원·달러 하락은 이날 외국인 순매수와 같은 방향이나, [연준 긴축 경계 속 달러 이슈](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ienBPYzNDazhjRTZiMWNhTHpxOUxsNVdWY2RfODdvQ2UwVEo4bkE3QTVTV1ZNak4tcmVMcUtEWWRqRDBEajNna18zMVRISmNILWRhX1l3N3BPeFZyc3JV?oc=5)와 인플레이션 보도는 금리 민감 자산의 재평가 위험을 남긴다.\n\n## 월별 국내 경기 둔화와 다음 확인 조건\n\n월별 한국 매크로는 단기 수급과 충돌한다. 2026년 10월 선행지수 순환변동치는 전월 대비 -0.4p, 동행지수도 -0.4p였고, 가동률지수는 전월 대비 -2.8677%, 소매판매액지수는 -4.1985%, 전산업생산지수는 -2.1155%였다. 11월 소비자심리지수도 전월 대비 -2.3p, 경제심리지수는 -0.9p다. 반면 10월 실업률은 전월 대비 -0.1%p, 수출금액지수는 전년 동월 대비 +107.6131%로 긍정적이었다. CPI와 PPI는 각각 11월·10월 전년 동월 대비 +2.7304%, +7.2102%로 물가 방향만으로 호재·악재를 판단하지 않는다.\n\n따라서 이는 일중 상승의 근거가 아니라 중기 배경이다. 다음 관찰점은 기관·외국인 순매수의 연속성, 원·달러 하락 지속, AI 관련 실제 수요 확인이다. 오늘의 중립·선별 대응 논리는 외국인과 기관이 동반 순매도로 전환하면서 원화 약세와 VIX 반등이 동시에 나타날 경우 무효화된다.",
+  "analysis_status": "complete",
+  "analysis_note": null
+}

@@ -1,0 +1,73 @@
+{
+  "consensus": "AI·반도체 정책 충격과 외국인 대규모 순매도가 겹친 단기 위험회피 국면으로, 환율 안정과 20일 누적 상승만으로 성급한 반전을 판단하기 어렵다.",
+  "key_points": [
+    {
+      "point": "KOSPI -5.01%, KOSDAQ -5.92%와 외국인 -8,832억원이 핵심 위험 신호이며, 5일 누적 KOSPI도 -4.422%다.",
+      "sources": [
+        "market_data",
+        "flow_data",
+        "cumulative_context"
+      ]
+    },
+    {
+      "point": "USD/KRW는 1,319.70원, 일간 +0.02%로 제한적이어서 급락의 중심은 환율보다 AI·반도체 규제 및 테마 충격에 가깝다.",
+      "sources": [
+        "market_data",
+        "news",
+        "flow_data"
+      ]
+    },
+    {
+      "point": "10~11월 국내 경기·심리·내수는 약화됐지만 10월 고용·수출은 개선돼, 월별 거시 배경은 부정 일변도가 아닌 혼조다.",
+      "sources": [
+        "korea_macro_context"
+      ]
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "시장 국면 분류",
+      "majority": "7명 중 6명의 분류와 위원회 결론은 단기 리스크 오프다.",
+      "minority": "리스크 담당자는 RISK_ON으로 분류했지만, 실제 설명은 급락과 외국인 매도를 위험 신호로 제시해 내용상 다수 의견과 가깝다.",
+      "minority_agents": [
+        "risk"
+      ],
+      "why_it_matters": "분류 태그보다 실제 수치와 논거를 우선해야 하며, 위험선호 전환으로 오독해서는 안 된다."
+    },
+    {
+      "topic": "개인 수급의 방어력",
+      "majority": "전체 개인 수급은 -946억원으로 시장 전체를 방어하지 못했다.",
+      "minority": "수급 담당자는 KOSDAQ 개인 +3,196억원을 단기 반등 기대 매수로 해석했다.",
+      "minority_agents": [
+        "flow"
+      ],
+      "why_it_matters": "KOSDAQ 저가매수와 전체 시장의 수급 개선은 구분해야 하며, 외국인 매도 추세를 상쇄했다고 보기 어렵다."
+    },
+    {
+      "topic": "급락의 주된 배경",
+      "majority": "AI·반도체 규제, 오픈AI 충격, 글로벌 기술주 약세가 직접적인 단기 촉매라는 해석이 우세하다.",
+      "minority": "매크로 담당자는 국내 월별 경기·심리·생산 약화도 중기 부담으로 함께 강조했다.",
+      "minority_agents": [
+        "macro"
+      ],
+      "why_it_matters": "테마 충격이 진정돼도 국내 경기 모멘텀이 회복되지 않으면 반등의 지속성이 제한될 수 있다."
+    }
+  ],
+  "ops_guidance": [
+    {
+      "level": "OK",
+      "text": "외국인 수급, VIX, AI·반도체 규제 뉴스의 동시 진정 여부를 확인하며 방어적 대응을 유지한다."
+    },
+    {
+      "level": "CAUTION",
+      "text": "KOSDAQ 개인 순매수만으로 바닥을 단정하지 말고 5일 누적 하락과 시장별 수급 차이를 함께 본다."
+    },
+    {
+      "level": "AVOID",
+      "text": "하루 급락을 월별 경기지표와 동일시하거나, 변동성 완화 확인 전 공격적으로 비중을 확대하는 대응은 피한다."
+    }
+  ],
+  "sugeup_narrative": "## 12월 4일, AI 충격이 만든 동반 급락\n\nKOSPI는 5,241.55로 -5.01%, KOSDAQ은 711.39로 -5.92% 마감했다. USD/KRW는 1,319.70원으로 +0.02%에 그쳤지만 VIX는 20.60으로 5일 평균 20.236을 웃돌았다. 전체 수급은 외국인 -8,832억원, 기관 +345억원, 개인 -946억원이다. [코스피·코스닥, 오픈AI 쇼크에 5%대 급락 마감](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15d3pNSjFMZVhhdlNKWXhETmlEcHl3djloZXVYcUZ1VWtqQlRFM1FNMUVKMEZfQ2JMTUpydUQzMExjUnRKOEY1VGpnZF9DQTdLdXZwWHU3N0lrLUV2WmpSamJjWkhUUUk?oc=5)이라는 뉴스 키워드와 수급이 같은 방향을 가리킨 하루였다.\n\n## 외국인은 KOSPI를 줄이고, 개인은 KOSDAQ을 받았다\n\n외국인은 KOSPI에서 -10,079억원을 순매도한 반면 KOSDAQ에서는 +1,247억원을 순매수했다. 기관은 KOSPI +4,706억원, KOSDAQ -4,361억원으로 시장별 대응이 엇갈렸고, 개인도 KOSPI -4,142억원과 KOSDAQ +3,196억원으로 차별화됐다. 따라서 전면적인 국내 자금 이탈보다는 대형주·AI 관련 위험 재조정의 성격이 강하다.\n\n수급 담당자는 환율 상승이 +0.02%에 불과해 환차손 회피보다 정책·테마 위험이 외국인 매도의 주된 정황이라고 봤다. 특히 [미 의회의 엔비디아 조사 확대와 AI 반도체 규제 강화 추진](https://news.google.com/rss/articles/CBMigwFBVV95cUxOdElNMks2OXpFQWt1LVJmVVZSa1drWnZnM0JnV0QzYTlhMUZjZm5fbm51MEs0TTJkUjRVTXd3ckhEbjJaa3lHeUhUTlFZdU0tS0oxbmdGS0FFMzRCUDVRS3RyMVhqNnp4UEdnUnNxbElteUF2MGc4T0xncEtWR0FOUW1Taw?oc=5)이 기술주 위험 프리미엄을 높였다. 다만 뉴스와 매도의 인과관계가 확정된 것은 아니다.\n\n## 날짜별 핵심 이슈: 반도체 규제·금리·국내 경기\n\n1. **반도체·AI:** 오픈AI 충격과 규제 뉴스가 동반 급락의 직접 촉매다. 미국 NASDAQ도 -2.52%로 약세여서 국내만의 현상으로 보기 어렵다.\n2. **금리:** 미국 10년물 금리는 5.012%이며, [FOMC 이후 관건은 내년 점도표](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pWkFmLTcxQmIwbC1LU29NRzBjUW5ISnBhVEUzTVF5U3I5TkdFSlp1TzBzc0kxRjJzdDhfZ01ZNVlIQVdzNzB1S0VMVUkxOTlGZGlGUGxsSW43Zw?oc=5)라는 경계가 성장주 부담을 더한다.\n3. **국내 월별 지표:** 10월 선행·동행지수 순환변동치는 각각 전월 대비 -0.4p였고, 소매판매는 전월 대비 -4.1985%, 전산업생산은 -2.1155%였다. 11월 소비자심리도 전월 대비 -2.3p다. 반면 10월 실업률은 전월 대비 0.1%p 하락한 2.5%, 수출금액지수는 전년 동월 대비 +107.6131%로 상충한다. 11월 CPI +2.7304%, 10월 PPI +7.2102%는 전년 동월 대비 수치로 방향만으로 호재·악재를 단정할 수 없다. 이 월별 자료는 중기 배경이며 이날 급락을 직접 설명하는 당일 신호가 아니다.\n\n## 반등보다 확인이 먼저다\n\nKOSPI의 5일 누적 수익률은 -4.422%지만 20일 누적은 +0.657%이고 반전 신호는 없다. 단기 충격은 강하되 중기 추세가 완전히 붕괴했다고 확정하기도 이르다. 광 I/O·실리콘 포토닉스 의제 역시 장기 연구 과제일 뿐, 이날의 매수 신호로 사용할 수 없다.\n\n외국인 KOSPI 수급, VIX의 5일 평균 하회 여부, AI 규제 뉴스의 진정을 우선 확인해야 한다. **외국인이 순매수로 전환하고 VIX가 5일 평균 아래에서 안정되면서 지수 하락이 멈춘다면, 오늘의 단기 리스크 오프 판단은 무효화된다.**",
+  "analysis_status": "complete",
+  "analysis_note": null
+}
