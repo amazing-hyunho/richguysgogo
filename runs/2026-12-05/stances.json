@@ -2,85 +2,86 @@
   {
     "agent_name": "macro",
     "core_claims": [
-      "KOSPI와 KOSDAQ이 단기 급락하며 외국인 대규모 순매도세가 뚜렷합니다.",
-      "한국 월별 경기·심리·생산·소비 지표는 모두 부정적으로, 중기 경기 모멘텀 약화가 확인됩니다.",
-      "수출과 고용은 긍정적이나, 단기 시장 충격과 중기 경기 부진 신호가 혼재되어 있습니다."
+      "KOSPI가 단기 급락(-5%) 및 외국인 대규모 순매도 등 시장 위험 신호가 뚜렷합니다.",
+      "한국 10월~11월 경기·심리·생산·소비 지표는 모두 부진해 중기적으로도 부담이 큽니다.",
+      "수출·고용 등 일부 긍정 신호가 있으나, 전체적으로 위험회피 심리가 우세합니다."
     ],
-    "korean_comment": "단기 급락과 중기 경기 부진 신호가 동시에 나타나 신중한 접근이 필요합니다.",
-    "raw_response": "{\n  \"agent_name\": \"MACRO pre-analysis agent\",\n  \"core_claims\": [\n    \"KOSPI와 KOSDAQ이 단기 급락하며 외국인 대규모 순매도세가 뚜렷합니다.\",\n    \"한국 월별 경기·심리·생산·소비 지표는 모두 부정적으로, 중기 경기 모멘텀 약화가 확인됩니다.\",\n    \"수출과 고용은 긍정적이나, 단기 시장 충격과 중기 경기 부진 신호가 혼재되어 있습니다.\"\n  ],\n  \"korean_comment\": \"단기 급락과 중기 경기 부진 신호가 동시에 나타나 신중한 접근이 필요합니다.\",\n  \"regime_tag\": \"RISK_OFF\",\n  \"evidence_ids\": [\n    \"snapshot.market_summary.kospi_change_pct\",\n    \"snapshot.flow_summary.foreign_net\",\n    \"snapshot.korea_macro_context\",\n    \"snapshot.cumulative_context.kospi_5d_cum_pct\",\n    \"snapshot.cumulative_context.kospi_20d_cum_pct\",\n    \"snapshot.cumulative_context.vix_5d_avg\",\n    \"snapshot.news_headlines\"\n  ],\n  \"confidence\": \"MED\"\n}",
+    "korean_comment": "단기·중기 모두 위험 신호가 강해 보수적 접근이 필요합니다.",
+    "raw_response": "{\n  \"agent_name\": \"MACRO pre-analysis agent\",\n  \"core_claims\": [\n    \"KOSPI가 단기 급락(-5%) 및 외국인 대규모 순매도 등 시장 위험 신호가 뚜렷합니다.\",\n    \"한국 10월~11월 경기·심리·생산·소비 지표는 모두 부진해 중기적으로도 부담이 큽니다.\",\n    \"수출·고용 등 일부 긍정 신호가 있으나, 전체적으로 위험회피 심리가 우세합니다.\"\n  ],\n  \"korean_comment\": \"단기·중기 모두 위험 신호가 강해 보수적 접근이 필요합니다.\",\n  \"regime_tag\": \"RISK_OFF\",\n  \"evidence_ids\": [\n    \"snapshot.market_summary.kospi_change_pct\",\n    \"snapshot.flow_summary.foreign_net\",\n    \"snapshot.cumulative_context.kospi_5d_cum_pct\",\n    \"snapshot.cumulative_context.kospi_20d_cum_pct\",\n    \"snapshot.korea_macro_context\",\n    \"snapshot.markets.kr.kospi_pct\",\n    \"snapshot.markets.kr.kosdaq_pct\",\n    \"snapshot.cumulative_context.vix_5d_avg\"\n  ],\n  \"confidence\": \"HIGH\"\n}",
     "regime_tag": "RISK_OFF",
     "evidence_ids": [
       "snapshot.market_summary.kospi_change_pct",
       "snapshot.flow_summary.foreign_net",
-      "snapshot.korea_macro_context",
       "snapshot.cumulative_context.kospi_5d_cum_pct",
       "snapshot.cumulative_context.kospi_20d_cum_pct",
-      "snapshot.cumulative_context.vix_5d_avg",
-      "snapshot.news_headlines"
+      "snapshot.korea_macro_context",
+      "snapshot.markets.kr.kospi_pct",
+      "snapshot.markets.kr.kosdaq_pct",
+      "snapshot.cumulative_context.vix_5d_avg"
     ],
-    "confidence": "MED"
+    "confidence": "HIGH"
   },
   {
     "agent_name": "flow",
     "core_claims": [
-      "외국인 대규모 매도는 반도체/AI 규제 및 오픈AI 쇼크 등 정책/테마 리스크가 주요 원인입니다.",
-      "USD/KRW는 소폭 상승에 그쳐 환차손 회피 목적보다는 글로벌 테마 리스크에 따른 포트폴리오 조정 성격이 강합니다.",
-      "개인 매수는 KOSDAQ 중심으로 나타났으나, 최근 5일간 누적 하락폭이 커 추세적 흡수력은 제한적입니다. 국내 변동성 직접 판단 제한적 (VKOSPI 미제공)"
+      "외국인은 KOSPI에서 대규모 순매도, KOSDAQ은 소폭 순매수로 차별화됨.",
+      "주요 원인은 미국 반도체/AI 급락, 고금리(미국 10Y 5%대), 글로벌 변동성(VIX↑), 경기 둔화 우려임.",
+      "개인 매수는 KOSDAQ 중심으로 나타났으나, 레버리지 추격성 성격이 강해 지속성은 낮음."
     ],
-    "korean_comment": "정책/테마 리스크와 글로벌 변동성 확대로 외국인 매도 우위, 개인은 단기 반등 기대 매수세 유입.",
-    "raw_response": "{\n  \"agent_name\": \"FLOW pre-analysis agent (Korean market)\",\n  \"core_claims\": [\n    \"외국인 대규모 매도는 반도체/AI 규제 및 오픈AI 쇼크 등 정책/테마 리스크가 주요 원인입니다.\",\n    \"USD/KRW는 소폭 상승에 그쳐 환차손 회피 목적보다는 글로벌 테마 리스크에 따른 포트폴리오 조정 성격이 강합니다.\",\n    \"개인 매수는 KOSDAQ 중심으로 나타났으나, 최근 5일간 누적 하락폭이 커 추세적 흡수력은 제한적입니다. 국내 변동성 직접 판단 제한적 (VKOSPI 미제공)\"\n  ],\n  \"korean_comment\": \"정책/테마 리스크와 글로벌 변동성 확대로 외국인 매도 우위, 개인은 단기 반등 기대 매수세 유입.\",\n  \"regime_tag\": \"RISK_OFF\",\n  \"confidence\": \"HIGH\",\n  \"evidence_ids\": [\n    \"snapshot.flow_summary.note\",\n    \"snapshot.korean_market_flow\",\n    \"snapshot.market_summary.kospi_change_pct\",\n    \"snapshot.market_summary.usdkrw\",\n    \"snapshot.news_headlines\",\n    \"snapshot.cumulative_context.kospi_5d_cum_pct\",\n    \"snapshot.cumulative_context.kospi_20d_cum_pct\",\n    \"snapshot.cumulative_context.kospi_abs_move_5d_avg\",\n    \"snapshot.cumulative_context.vix_5d_avg\"\n  ]\n}",
+    "korean_comment": "외국인 대규모 매도세에 개인이 일부 흡수하는 불안정한 수급 구도입니다.",
+    "raw_response": "{\n  \"agent_name\": \"FLOW pre-analysis agent (Korean market investor behavior)\",\n  \"core_claims\": [\n    \"외국인은 KOSPI에서 대규모 순매도, KOSDAQ은 소폭 순매수로 차별화됨.\",\n    \"주요 원인은 미국 반도체/AI 급락, 고금리(미국 10Y 5%대), 글로벌 변동성(VIX↑), 경기 둔화 우려임.\",\n    \"개인 매수는 KOSDAQ 중심으로 나타났으나, 레버리지 추격성 성격이 강해 지속성은 낮음.\"\n  ],\n  \"korean_comment\": \"외국인 대규모 매도세에 개인이 일부 흡수하는 불안정한 수급 구도입니다.\",\n  \"regime_tag\": \"RISK_OFF\",\n  \"confidence\": \"HIGH\",\n  \"evidence_ids\": [\n    \"snapshot.flow_summary.note\",\n    \"snapshot.korean_market_flow\",\n    \"snapshot.market_summary.kospi_change_pct\",\n    \"snapshot.markets.kr.kosdaq_pct\",\n    \"snapshot.news_headlines\",\n    \"snapshot.macro.daily.us10y\",\n    \"snapshot.markets.volatility.vix\",\n    \"snapshot.cumulative_context.kospi_5d_cum_pct\",\n    \"snapshot.cumulative_context.kospi_20d_cum_pct\"\n  ]\n}",
     "regime_tag": "RISK_OFF",
     "evidence_ids": [
       "snapshot.flow_summary.note",
       "snapshot.korean_market_flow",
       "snapshot.market_summary.kospi_change_pct",
-      "snapshot.market_summary.usdkrw",
+      "snapshot.markets.kr.kosdaq_pct",
       "snapshot.news_headlines",
+      "snapshot.macro.daily.us10y",
+      "snapshot.markets.volatility.vix",
       "snapshot.cumulative_context.kospi_5d_cum_pct",
-      "snapshot.cumulative_context.kospi_20d_cum_pct",
-      "snapshot.cumulative_context.kospi_abs_move_5d_avg",
-      "snapshot.cumulative_context.vix_5d_avg"
+      "snapshot.cumulative_context.kospi_20d_cum_pct"
     ],
     "confidence": "HIGH"
   },
   {
     "agent_name": "sector",
     "core_claims": [
-      "KOSPI와 KOSDAQ이 5% 이상 급락하며 단기 변동성이 매우 확대됨.",
-      "외국인 대규모 순매도와 최근 5일간 누적 하락세가 뚜렷함.",
-      "중기적으로는 20일 누적 수익률이 플러스이나, 단기 위험 신호가 우세함."
+      "KOSPI와 KOSDAQ 모두 최근 5일간 급락세를 보임.",
+      "외국인 대규모 순매도와 시장 변동성(VIX) 상승이 동반됨.",
+      "한국 경기·심리지표는 부정적, 수출·고용만 일부 긍정."
     ],
-    "korean_comment": "단기적으로 시장 위험이 크게 확대된 상황입니다.",
-    "raw_response": "{\n  \"agent_name\": \"SECTOR\",\n  \"core_claims\": [\n    \"KOSPI와 KOSDAQ이 5% 이상 급락하며 단기 변동성이 매우 확대됨.\",\n    \"외국인 대규모 순매도와 최근 5일간 누적 하락세가 뚜렷함.\",\n    \"중기적으로는 20일 누적 수익률이 플러스이나, 단기 위험 신호가 우세함.\"\n  ],\n  \"korean_comment\": \"단기적으로 시장 위험이 크게 확대된 상황입니다.\",\n  \"regime_tag\": \"RISK_OFF\",\n  \"evidence_ids\": [\n    \"snapshot.market_summary.note\",\n    \"snapshot.flow_summary.note\",\n    \"snapshot.cumulative_context.kospi_5d_cum_pct\",\n    \"snapshot.cumulative_context.kospi_20d_cum_pct\",\n    \"snapshot.cumulative_context.kospi_abs_move_5d_avg\",\n    \"snapshot.cumulative_context.note\",\n    \"snapshot.news_headlines\"\n  ],\n  \"confidence\": \"HIGH\"\n}",
+    "korean_comment": "시장 전반에 걸쳐 위험회피 심리가 강하게 나타나고 있습니다.",
+    "raw_response": "{\n  \"agent_name\": \"SECTOR\",\n  \"core_claims\": [\n    \"KOSPI와 KOSDAQ 모두 최근 5일간 급락세를 보임.\",\n    \"외국인 대규모 순매도와 시장 변동성(VIX) 상승이 동반됨.\",\n    \"한국 경기·심리지표는 부정적, 수출·고용만 일부 긍정.\"\n  ],\n  \"korean_comment\": \"시장 전반에 걸쳐 위험회피 심리가 강하게 나타나고 있습니다.\",\n  \"regime_tag\": \"RISK_OFF\",\n  \"confidence\": \"HIGH\",\n  \"evidence_ids\": [\n    \"snapshot.cumulative_context.kospi_5d_cum_pct\",\n    \"snapshot.cumulative_context.kospi_20d_cum_pct\",\n    \"snapshot.flow_summary.foreign_net\",\n    \"snapshot.markets.kr.kospi_pct\",\n    \"snapshot.markets.kr.kosdaq_pct\",\n    \"snapshot.markets.volatility.vix\",\n    \"snapshot.korea_macro_context\"\n  ]\n}",
     "regime_tag": "RISK_OFF",
     "evidence_ids": [
-      "snapshot.market_summary.note",
-      "snapshot.flow_summary.note",
       "snapshot.cumulative_context.kospi_5d_cum_pct",
       "snapshot.cumulative_context.kospi_20d_cum_pct",
-      "snapshot.cumulative_context.kospi_abs_move_5d_avg",
-      "snapshot.cumulative_context.note",
-      "snapshot.news_headlines"
+      "snapshot.flow_summary.foreign_net",
+      "snapshot.markets.kr.kospi_pct",
+      "snapshot.markets.kr.kosdaq_pct",
+      "snapshot.markets.volatility.vix",
+      "snapshot.korea_macro_context"
     ],
     "confidence": "HIGH"
   },
   {
     "agent_name": "risk",
     "core_claims": [
-      "KOSPI와 KOSDAQ이 5% 이상 급락",
-      "외국인 대규모 순매도 지속",
-      "5일 누적 하락폭도 매우 큼"
+      "KOSPI와 KOSDAQ이 단기 급락세를 보임",
+      "외국인 대규모 순매도 및 변동성 지수 상승",
+      "5일 누적 하락과 수급 악화가 동반됨"
     ],
-    "korean_comment": "단기 급락과 외국인 매도세가 뚜렷합니다.",
-    "raw_response": "{\n  \"agent_name\": \"RISK pre-analysis agent\",\n  \"core_claims\": [\n    \"KOSPI와 KOSDAQ이 5% 이상 급락\",\n    \"외국인 대규모 순매도 지속\",\n    \"5일 누적 하락폭도 매우 큼\"\n  ],\n  \"korean_comment\": \"단기 급락과 외국인 매도세가 뚜렷합니다.\",\n  \"regime_tag\": \"RISK_ON\",\n  \"evidence_ids\": [\n    \"snapshot.market_summary.kospi_change_pct\",\n    \"snapshot.markets.kr.kosdaq_pct\",\n    \"snapshot.flow_summary.foreign_net\",\n    \"snapshot.cumulative_context.kospi_5d_cum_pct\",\n    \"snapshot.cumulative_context.kospi_abs_move_5d_avg\",\n    \"snapshot.news_headlines\"\n  ],\n  \"confidence\": \"HIGH\"\n}",
+    "korean_comment": "단기 급락과 외국인 매도세가 위험 신호를 강화합니다.",
+    "raw_response": "{\n  \"agent_name\": \"RISK_pre_analysis_agent\",\n  \"core_claims\": [\n    \"KOSPI와 KOSDAQ이 단기 급락세를 보임\",\n    \"외국인 대규모 순매도 및 변동성 지수 상승\",\n    \"5일 누적 하락과 수급 악화가 동반됨\"\n  ],\n  \"korean_comment\": \"단기 급락과 외국인 매도세가 위험 신호를 강화합니다.\",\n  \"regime_tag\": \"RISK_ON\",\n  \"evidence_ids\": [\n    \"snapshot.markets.kr.kospi_pct\",\n    \"snapshot.markets.kr.kosdaq_pct\",\n    \"snapshot.flow_summary.foreign_net\",\n    \"snapshot.cumulative_context.kospi_5d_cum_pct\",\n    \"snapshot.cumulative_context.kospi_abs_move_5d_avg\",\n    \"snapshot.markets.volatility.vix\"\n  ],\n  \"confidence\": \"HIGH\"\n}",
     "regime_tag": "RISK_ON",
     "evidence_ids": [
-      "snapshot.market_summary.kospi_change_pct",
+      "snapshot.markets.kr.kospi_pct",
       "snapshot.markets.kr.kosdaq_pct",
       "snapshot.flow_summary.foreign_net",
       "snapshot.cumulative_context.kospi_5d_cum_pct",
       "snapshot.cumulative_context.kospi_abs_move_5d_avg",
-      "snapshot.news_headlines"
+      "snapshot.markets.volatility.vix"
     ],
     "confidence": "HIGH"
   },
@@ -88,61 +89,61 @@
     "agent_name": "earnings",
     "core_claims": [
       "실적 모멘텀 약화 신호가 뚜렷함",
-      "외국인 대규모 순매도와 5일 누적 급락은 일시적 충격을 넘어섬",
+      "외국인 대규모 순매도와 시장 급락이 단기적 충격을 넘어설 가능성",
       "중기 실적 추정치 하향 압력 지속 예상"
     ],
-    "korean_comment": "실적 추정치 하향 조정 가능성이 높아진 구간입니다.",
-    "raw_response": "{\n  \"agent_name\": \"EARNINGS-REVISION\",\n  \"core_claims\": [\n    \"실적 모멘텀 약화 신호가 뚜렷함\",\n    \"외국인 대규모 순매도와 5일 누적 급락은 일시적 충격을 넘어섬\",\n    \"중기 실적 추정치 하향 압력 지속 예상\"\n  ],\n  \"korean_comment\": \"실적 추정치 하향 조정 가능성이 높아진 구간입니다.\",\n  \"regime_tag\": \"RISK_OFF\",\n  \"evidence_ids\": [\n    \"snapshot.cumulative_context.kospi_5d_cum_pct\",\n    \"snapshot.cumulative_context.kospi_20d_cum_pct\",\n    \"snapshot.flow_summary.foreign_net\",\n    \"snapshot.phase_two_signals.earnings_signal_score\",\n    \"snapshot.news_headlines\"\n  ],\n  \"confidence\": \"HIGH\"\n}",
+    "korean_comment": "실적 추정치 하향 조정이 당분간 이어질 전망입니다.",
+    "raw_response": "{\n  \"agent_name\": \"EARNINGS-REVISION\",\n  \"core_claims\": [\n    \"실적 모멘텀 약화 신호가 뚜렷함\",\n    \"외국인 대규모 순매도와 시장 급락이 단기적 충격을 넘어설 가능성\",\n    \"중기 실적 추정치 하향 압력 지속 예상\"\n  ],\n  \"korean_comment\": \"실적 추정치 하향 조정이 당분간 이어질 전망입니다.\",\n  \"regime_tag\": \"RISK_OFF\",\n  \"confidence\": \"HIGH\",\n  \"evidence_ids\": [\n    \"snapshot.market_summary.kospi_change_pct\",\n    \"snapshot.flow_summary.foreign_net\",\n    \"snapshot.cumulative_context.kospi_5d_cum_pct\",\n    \"snapshot.cumulative_context.kospi_20d_cum_pct\",\n    \"snapshot.cumulative_context.kospi_abs_move_5d_avg\",\n    \"snapshot.phase_two_signals.earnings_signal_score\"\n  ]\n}",
     "regime_tag": "RISK_OFF",
     "evidence_ids": [
+      "snapshot.market_summary.kospi_change_pct",
+      "snapshot.flow_summary.foreign_net",
       "snapshot.cumulative_context.kospi_5d_cum_pct",
       "snapshot.cumulative_context.kospi_20d_cum_pct",
-      "snapshot.flow_summary.foreign_net",
-      "snapshot.phase_two_signals.earnings_signal_score",
-      "snapshot.news_headlines"
+      "snapshot.cumulative_context.kospi_abs_move_5d_avg",
+      "snapshot.phase_two_signals.earnings_signal_score"
     ],
     "confidence": "HIGH"
   },
   {
     "agent_name": "breadth",
     "core_claims": [
-      "KOSPI와 KOSDAQ 모두 단기 급락과 광범위한 하락 확산이 확인됨.",
-      "5일 누적 하락폭과 시장 내 확산도 악화로 시장 내부 체력 약화.",
-      "외국인 대규모 순매도와 변동성 지표(VIX) 상승도 위험 신호."
+      "KOSPI와 KOSDAQ 모두 단기 급락과 광범위한 하락세가 확인됨.",
+      "시장 내 확산도 악화와 외국인 대규모 순매도, 변동성 상승이 동반됨.",
+      "20일 누적은 아직 플러스이나, 단기 리스크 확산이 뚜렷함."
     ],
-    "korean_comment": "시장 전반에 걸친 하락 확산과 수급 악화가 뚜렷합니다.",
-    "raw_response": "{\n  \"agent_name\": \"BREADTH/TECHNICAL\",\n  \"core_claims\": [\n    \"KOSPI와 KOSDAQ 모두 단기 급락과 광범위한 하락 확산이 확인됨.\",\n    \"5일 누적 하락폭과 시장 내 확산도 악화로 시장 내부 체력 약화.\",\n    \"외국인 대규모 순매도와 변동성 지표(VIX) 상승도 위험 신호.\"\n  ],\n  \"korean_comment\": \"시장 전반에 걸친 하락 확산과 수급 악화가 뚜렷합니다.\",\n  \"regime_tag\": \"RISK_OFF\",\n  \"evidence_ids\": [\n    \"snapshot.cumulative_context.kospi_5d_cum_pct\",\n    \"snapshot.cumulative_context.kospi_abs_move_5d_avg\",\n    \"snapshot.phase_two_signals.breadth_signal_score\",\n    \"snapshot.flow_summary.foreign_net\",\n    \"snapshot.markets.kr.kospi_pct\",\n    \"snapshot.markets.kr.kosdaq_pct\",\n    \"snapshot.markets.volatility.vix\"\n  ],\n  \"confidence\": \"HIGH\"\n}",
+    "korean_comment": "시장 전반에 걸친 하락과 수급 악화가 뚜렷합니다.",
+    "raw_response": "{\n  \"agent_name\": \"BREADTH/TECHNICAL\",\n  \"core_claims\": [\n    \"KOSPI와 KOSDAQ 모두 단기 급락과 광범위한 하락세가 확인됨.\",\n    \"시장 내 확산도 악화와 외국인 대규모 순매도, 변동성 상승이 동반됨.\",\n    \"20일 누적은 아직 플러스이나, 단기 리스크 확산이 뚜렷함.\"\n  ],\n  \"korean_comment\": \"시장 전반에 걸친 하락과 수급 악화가 뚜렷합니다.\",\n  \"regime_tag\": \"RISK_OFF\",\n  \"evidence_ids\": [\n    \"snapshot.markets.kr.kospi_pct\",\n    \"snapshot.markets.kr.kosdaq_pct\",\n    \"snapshot.flow_summary.foreign_net\",\n    \"snapshot.cumulative_context.kospi_5d_cum_pct\",\n    \"snapshot.cumulative_context.kospi_20d_cum_pct\",\n    \"snapshot.cumulative_context.kospi_abs_move_5d_avg\",\n    \"snapshot.cumulative_context.vix_5d_avg\",\n    \"snapshot.phase_two_signals.breadth_signal_score\"\n  ],\n  \"confidence\": \"HIGH\"\n}",
     "regime_tag": "RISK_OFF",
     "evidence_ids": [
-      "snapshot.cumulative_context.kospi_5d_cum_pct",
-      "snapshot.cumulative_context.kospi_abs_move_5d_avg",
-      "snapshot.phase_two_signals.breadth_signal_score",
-      "snapshot.flow_summary.foreign_net",
       "snapshot.markets.kr.kospi_pct",
       "snapshot.markets.kr.kosdaq_pct",
-      "snapshot.markets.volatility.vix"
+      "snapshot.flow_summary.foreign_net",
+      "snapshot.cumulative_context.kospi_5d_cum_pct",
+      "snapshot.cumulative_context.kospi_20d_cum_pct",
+      "snapshot.cumulative_context.kospi_abs_move_5d_avg",
+      "snapshot.cumulative_context.vix_5d_avg",
+      "snapshot.phase_two_signals.breadth_signal_score"
     ],
     "confidence": "HIGH"
   },
   {
     "agent_name": "liquidity",
     "core_claims": [
-      "KOSPI 5% 급락과 외국인 대규모 순매도는 유동성 악화 신호입니다.",
-      "VIX 20대, 5일 평균 변동성도 높아 위험회피 심리가 강합니다.",
-      "환율은 안정적이나, 정책·유동성 환경은 보수적 해석이 필요합니다."
+      "KOSPI 5일 누적 급락과 변동성 급등이 위험회피 신호입니다.",
+      "외국인 대규모 순매도와 VIX 20 이상은 유동성 경색 우려를 강화합니다.",
+      "달러/원 환율은 급등하지 않았으나, 정책 민감 자금 유출이 뚜렷합니다."
     ],
-    "korean_comment": "유동성 및 정책 민감 지표가 위험회피 국면을 시사합니다.",
-    "raw_response": "{\n  \"agent_name\": \"LIQUIDITY/POLICY\",\n  \"core_claims\": [\n    \"KOSPI 5% 급락과 외국인 대규모 순매도는 유동성 악화 신호입니다.\",\n    \"VIX 20대, 5일 평균 변동성도 높아 위험회피 심리가 강합니다.\",\n    \"환율은 안정적이나, 정책·유동성 환경은 보수적 해석이 필요합니다.\"\n  ],\n  \"korean_comment\": \"유동성 및 정책 민감 지표가 위험회피 국면을 시사합니다.\",\n  \"regime_tag\": \"RISK_OFF\",\n  \"evidence_ids\": [\n    \"snapshot.market_summary.kospi_change_pct\",\n    \"snapshot.flow_summary.foreign_net\",\n    \"snapshot.cumulative_context.kospi_5d_cum_pct\",\n    \"snapshot.cumulative_context.kospi_abs_move_5d_avg\",\n    \"snapshot.cumulative_context.vix_5d_avg\",\n    \"snapshot.markets.volatility.vix\",\n    \"snapshot.markets.fx.usdkrw\",\n    \"snapshot.cumulative_context.usdkrw_5d_change_pct\"\n  ],\n  \"confidence\": \"HIGH\"\n}",
+    "korean_comment": "유동성 악화와 변동성 확대로 보수적 대응이 필요합니다.",
+    "raw_response": "{\n  \"agent_name\": \"LIQUIDITY/POLICY\",\n  \"core_claims\": [\n    \"KOSPI 5일 누적 급락과 변동성 급등이 위험회피 신호입니다.\",\n    \"외국인 대규모 순매도와 VIX 20 이상은 유동성 경색 우려를 강화합니다.\",\n    \"달러/원 환율은 급등하지 않았으나, 정책 민감 자금 유출이 뚜렷합니다.\"\n  ],\n  \"korean_comment\": \"유동성 악화와 변동성 확대로 보수적 대응이 필요합니다.\",\n  \"regime_tag\": \"RISK_OFF\",\n  \"evidence_ids\": [\n    \"snapshot.cumulative_context.kospi_5d_cum_pct\",\n    \"snapshot.cumulative_context.kospi_abs_move_5d_avg\",\n    \"snapshot.markets.volatility.vix\",\n    \"snapshot.flow_summary.foreign_net\",\n    \"snapshot.markets.fx.usdkrw_pct\",\n    \"snapshot.cumulative_context.vix_5d_avg\"\n  ],\n  \"confidence\": \"HIGH\"\n}",
     "regime_tag": "RISK_OFF",
     "evidence_ids": [
-      "snapshot.market_summary.kospi_change_pct",
-      "snapshot.flow_summary.foreign_net",
       "snapshot.cumulative_context.kospi_5d_cum_pct",
       "snapshot.cumulative_context.kospi_abs_move_5d_avg",
-      "snapshot.cumulative_context.vix_5d_avg",
       "snapshot.markets.volatility.vix",
-      "snapshot.markets.fx.usdkrw",
-      "snapshot.cumulative_context.usdkrw_5d_change_pct"
+      "snapshot.flow_summary.foreign_net",
+      "snapshot.markets.fx.usdkrw_pct",
+      "snapshot.cumulative_context.vix_5d_avg"
     ],
     "confidence": "HIGH"
   }
