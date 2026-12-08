@@ -204,6 +204,7 @@ def _build_morning_brief(
     # ── 대시보드 링크 ─────────────────────────────
     lines.append("🔗 대시보드")
     lines.append("  https://amazing-hyunho.github.io/richguysgogo/")
+    lines.append("  업종 레이더 https://amazing-hyunho.github.io/richguysgogo/industry-radar/")
     lines.append("")
 
     # Telegram bot quick help entry point.
@@ -614,3 +615,4 @@ def _is_domestic_headline(text: str) -> bool:
 
 if __name__ == "__main__":
     main()
+
