@@ -43,9 +43,23 @@ def refresh_meeting_data(data: dict) -> None:
     data["meeting_handoff"] = build_dashboard.load_handoff_context()
 
 
+def refresh_published_daily_rows(data: dict) -> None:
+    rows_path = ROOT_DIR / "runs" / "daily_dashboard_rows.json"
+    if not rows_path.is_file():
+        return
+
+    published = json.loads(rows_path.read_text(encoding="utf-8"))
+    for key in ("market_daily", "market_flow_daily", "daily_macro", "committee_history"):
+        date_field = "market_date" if key == "committee_history" else "date"
+        rows_by_date = {row[date_field]: row for row in published.get(key, [])}
+        rows_by_date.update({row[date_field]: row for row in data.get(key, [])})
+        data[key] = [rows_by_date[date] for date in sorted(rows_by_date)]
+
+
 def main() -> None:
     output_path = build_dashboard.OUTPUT_PATH
     data = load_embedded_dashboard_data(output_path)
+    refresh_published_daily_rows(data)
     data["korea_macro"] = build_dashboard.load_korea_macro_data()
     # Meetings are file-backed; refresh them on Pages even when the DB is absent.
     refresh_meeting_data(data)
