@@ -63,8 +63,24 @@ def main() -> None:
     data["korea_macro"] = build_dashboard.load_korea_macro_data()
     # Meetings are file-backed; refresh them on Pages even when the DB is absent.
     refresh_meeting_data(data)
-    data["research_radar"] = build_dashboard.load_research_radar_dashboard_data()
-    data["supply_chain"] = build_dashboard.load_supply_chain_dashboard_data()
+    research_radar = build_dashboard.load_research_radar_dashboard_data()
+    embedded_radar = data.get("research_radar") or {}
+    if not embedded_radar or (research_radar.get("as_of") or "") > (embedded_radar.get("as_of") or ""):
+        data["research_radar"] = research_radar
+    future_economy = build_dashboard.load_future_economy_dashboard_data()
+    embedded_future_economy = data.get("future_economy") or {}
+    if not embedded_future_economy or (future_economy.get("as_of") or "") > (embedded_future_economy.get("as_of") or ""):
+        data["future_economy"] = future_economy
+    supply_chain = build_dashboard.load_supply_chain_dashboard_data()
+    embedded_supply = data.get("supply_chain") or {}
+    monitor = supply_chain.get("monitor") or {}
+    embedded_monitor = embedded_supply.get("monitor") or {}
+    if embedded_supply and (supply_chain.get("view_as_of") or "") <= (embedded_supply.get("view_as_of") or ""):
+        supply_chain = dict(embedded_supply)
+    supply_chain["monitor"] = max(
+        (monitor, embedded_monitor), key=lambda value: value.get("generated_at") or ""
+    )
+    data["supply_chain"] = supply_chain
     output_path.write_text(build_dashboard.build_dashboard_html(data), encoding="utf-8")
     print(f"Pages dashboard rendered: {output_path}")
 
