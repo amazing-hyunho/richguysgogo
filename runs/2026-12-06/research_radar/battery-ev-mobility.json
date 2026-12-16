@@ -1,0 +1,194 @@
+{
+  "schema_version": "research-radar-report-v1",
+  "theme": {
+    "theme_id": "battery-ev-mobility",
+    "name": "배터리·전기차·차세대 이동수단",
+    "thesis": "차세대 배터리의 수명·안전·원가 개선이 전기차 채택과 소재·장비 공급망 변화로 이어지는지 추적한다."
+  },
+  "as_of": "2026-12-06",
+  "status": "emerging",
+  "status_label": "초기 관찰",
+  "chain_score": 0.0,
+  "confidence": 10.72,
+  "stages": [
+    {
+      "stage": "research_validation",
+      "label": "연구 검증",
+      "score": 0.0,
+      "net_signal": 0.0,
+      "confidence": 42.88,
+      "evidence_count": 2,
+      "distinct_source_count": 1,
+      "positive_count": 1,
+      "neutral_count": 0,
+      "negative_count": 1,
+      "evidence_ids": [
+        "arxiv-2611-15818v1",
+        "arxiv-2611-40965v1"
+      ],
+      "passed": false
+    },
+    {
+      "stage": "talent_mobility",
+      "label": "인재 이동·창업",
+      "score": 0.0,
+      "net_signal": 0.0,
+      "confidence": 0.0,
+      "evidence_count": 0,
+      "distinct_source_count": 0,
+      "positive_count": 0,
+      "neutral_count": 0,
+      "negative_count": 0,
+      "evidence_ids": [],
+      "passed": false
+    },
+    {
+      "stage": "capital_formation",
+      "label": "자본 형성",
+      "score": 0.0,
+      "net_signal": 0.0,
+      "confidence": 0.0,
+      "evidence_count": 0,
+      "distinct_source_count": 0,
+      "positive_count": 0,
+      "neutral_count": 0,
+      "negative_count": 0,
+      "evidence_ids": [],
+      "passed": false
+    },
+    {
+      "stage": "infrastructure_bottleneck",
+      "label": "인프라 병목",
+      "score": 0.0,
+      "net_signal": 0.0,
+      "confidence": 0.0,
+      "evidence_count": 0,
+      "distinct_source_count": 0,
+      "positive_count": 0,
+      "neutral_count": 0,
+      "negative_count": 0,
+      "evidence_ids": [],
+      "passed": false
+    },
+    {
+      "stage": "earnings_confirmation",
+      "label": "상장사 실적 확인",
+      "score": 0.0,
+      "net_signal": 0.0,
+      "confidence": 0.0,
+      "evidence_count": 0,
+      "distinct_source_count": 0,
+      "positive_count": 0,
+      "neutral_count": 0,
+      "negative_count": 0,
+      "evidence_ids": [],
+      "passed": false
+    }
+  ],
+  "public_companies": [],
+  "evidence": [
+    {
+      "evidence_id": "arxiv-2611-15818v1",
+      "stage": "research_validation",
+      "stage_label": "연구 검증",
+      "event_type": "weekly-paper-signal",
+      "title": "Lithium redistribution and electrode degradation in commercial NMC/Graphite and LCO/Graphite cells under high-rate cycling conditions",
+      "claim": "상용 NMC811/흑연 및 LCO/흑연 리튬이온전지에서 고율(2C, 3C) 충전 시 음극(흑연) 내 리튬 축적과 표면 퇴적, 구조 변화가 가속화되어 급격한 용량 저하와 열화가 발생함을 다양한 분석법으로 실험적으로 확인했다.",
+      "event_date": "2026-11-11",
+      "known_at": "2026-11-11",
+      "date_precision": "day",
+      "source_url": "https://arxiv.org/abs/2611.15818v1",
+      "source_name": "arXiv",
+      "source_kind": "academic_preprint",
+      "source_reliability": 0.75,
+      "direction": "negative",
+      "strength": 0.7,
+      "signed_signal": -0.525,
+      "limitation": "100회 충전/방전의 단기 실험에 국한되며, 전기차 실제 운용 조건이나 장기 수명, 안전성, 원가 개선과의 직접적 연계는 검증되지 않았다.",
+      "tags": [
+        "weekly-paper",
+        "fast-charging",
+        "lithium-ion",
+        "degradation",
+        "anode",
+        "commercial-cell",
+        "cycling"
+      ]
+    },
+    {
+      "evidence_id": "arxiv-2611-40965v1",
+      "stage": "research_validation",
+      "stage_label": "연구 검증",
+      "event_type": "weekly-paper-signal",
+      "title": "The Sodium-Metal Interface to Na$_5$RSi$_4$O$_{12}$: Stability, Kinetics and Current-Constriction",
+      "claim": "Na$_5$RSi$_4$O$_{12}$ 계열 희토류 실리케이트 고체전해질이 상온에서 나트륨 금속과의 계면 저항이 수년간 저항성 열화 없이 안정적으로 유지되며, 계면 저항이 임피던스 스펙트럼에서 별도로 식별되지 않을 정도로 낮출 수 있어 상온 고체상태 나트륨 배터리 적용 가능성이 있음을 실험적으로 보였다.",
+      "event_date": "2026-11-30",
+      "known_at": "2026-11-30",
+      "date_precision": "day",
+      "source_url": "https://arxiv.org/abs/2611.40965v1",
+      "source_name": "arXiv",
+      "source_kind": "academic_preprint",
+      "source_reliability": 0.75,
+      "direction": "positive",
+      "strength": 0.7,
+      "signed_signal": 0.525,
+      "limitation": "고온에서는 나트륨 금속에 대해 열역학적으로 불안정하여 고온 응용에는 부적합하며, 상온에서의 장기적 분해 속도가 충분히 느리다는 점만 확인되었고 실제 전기차 등 대형 시스템 적용에 대한 검증은 이루어지지 않았다.",
+      "tags": [
+        "weekly-paper",
+        "solid-state",
+        "sodium-battery",
+        "interface",
+        "electrolyte",
+        "stability",
+        "impedance"
+      ]
+    }
+  ],
+  "excluded_evidence": [],
+  "data_gaps": [
+    "연구 검증: 순신호 0.00점으로 단계 통과 기준에 미달합니다.",
+    "인재 이동·창업: 기준일 현재 사용 가능한 근거가 없습니다.",
+    "자본 형성: 기준일 현재 사용 가능한 근거가 없습니다.",
+    "인프라 병목: 기준일 현재 사용 가능한 근거가 없습니다.",
+    "상장사 실적 확인: 기준일 현재 사용 가능한 근거가 없습니다.",
+    "근거와 연결된 상장사가 없습니다."
+  ],
+  "limitations": [
+    "주간 논문 레이더는 제목·초록만 해석하며 동료평가, 본문 재현성, 상용화를 자동으로 확정하지 않습니다.",
+    "논문 수와 기술 진전은 투자수익이나 기업 실적을 직접 의미하지 않습니다.",
+    "논문 단계의 셀 성능은 양산 수율과 자동차 채택을 의미하지 않습니다."
+  ],
+  "methodology": {
+    "stage_order": [
+      "research_validation",
+      "talent_mobility",
+      "capital_formation",
+      "infrastructure_bottleneck",
+      "earnings_confirmation"
+    ],
+    "stage_weights": {
+      "research_validation": 0.25,
+      "talent_mobility": 0.15,
+      "capital_formation": 0.2,
+      "infrastructure_bottleneck": 0.2,
+      "earnings_confirmation": 0.2
+    },
+    "stage_score_threshold": 60.0,
+    "stage_confidence_threshold": 50.0,
+    "source_reliability": {
+      "academic_primary": 1.0,
+      "academic_preprint": 0.75,
+      "regulatory_filing": 1.0,
+      "company_filing": 0.95,
+      "company_release": 0.82,
+      "reputable_media": 0.72,
+      "secondary_analysis": 0.55,
+      "other": 0.4
+    },
+    "lookahead_rule": "Include evidence only when known_at <= as_of.",
+    "score_formula": "mean(direction * strength * source_reliability) * 100, floored at 0",
+    "confidence_formula": "source-domain diversity, source quality, and evidence agreement",
+    "company_link_formula": "mean(strength * source_reliability) * directness_weight * 100",
+    "interpretation": "Chain and link scores measure evidence maturity/connection, not expected return or valuation."
+  }
+}

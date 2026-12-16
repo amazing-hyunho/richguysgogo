@@ -1,0 +1,195 @@
+{
+  "schema_version": "future-economy-committee-agenda-v1",
+  "as_of": "2026-12-13",
+  "items": [
+    {
+      "research_id": "bio-health-aging",
+      "title": "바이오·의료·고령화 기술",
+      "horizon_months": 12,
+      "thesis": "AI 기반 신약·진단·고령화 기술의 검증이 임상·허가·생산 수요로 이어지는지 추적한다.",
+      "weekly_change": "maintained",
+      "evidence_type_count": 4,
+      "top_evidence": [
+        {
+          "evidence_type": "corporate",
+          "title": "삼성바이오로직스 · 단일판매ㆍ공급계약체결(자율공시)",
+          "claim": "삼성바이오로직스가 DART에 단일판매ㆍ공급계약체결(자율공시) 공시를 제출했습니다.",
+          "event_date": "2026-10-02",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261002800830",
+          "source_name": "금융감독원 DART",
+          "direction": "positive"
+        },
+        {
+          "evidence_type": "policy",
+          "title": "Thomas Earley, D.D.S.; Decision and Order",
+          "claim": "미국 연방정부가 Thomas Earley, D.D.S.; Decision and Order 문서를 공식 게재했습니다.",
+          "event_date": "2026-08-28",
+          "source_url": "https://www.federalregister.gov/documents/2026/08/28/2026-17592/thomas-earley-dds-decision-and-order",
+          "source_name": "Federal Register · Justice Department, Drug Enforcement Administration",
+          "direction": "neutral"
+        },
+        {
+          "evidence_type": "research",
+          "title": "Chance-constrained selection of sequential intervention strategies from counterfactual estimates",
+          "claim": "관찰 데이터 기반 counterfactual 예측과 chance-constrained selection을 결합해 디지털 헬스 마이크로랜덤화 임상시험 등에서 누적 자원 초과 위험을 통제하면서도 성과-안전성 균형을 달성할 수 있음을 실제 환경 포함 5개 환경에서 실증하였다.",
+          "event_date": "2026-08-13",
+          "source_url": "https://arxiv.org/abs/2608.13209v1",
+          "source_name": "arXiv",
+          "direction": "positive"
+        },
+        {
+          "evidence_type": "market",
+          "title": "헬스케어·바이오 시장 확인 점수 77.0",
+          "claim": "프로젝트의 객관식 산업 사이클 계산에서 헬스케어·바이오의 시장 확인 점수는 77.0, 상태는 HOLD_EXTENDED입니다.",
+          "event_date": "2026-11-29",
+          "source_url": "https://data.krx.co.kr/contents/MDC/MAIN/main/index.cmd",
+          "source_name": "프로젝트 산업 사이클 DB",
+          "direction": "positive"
+        }
+      ],
+      "transmission_chain": [
+        "치료·진단 기술 검증",
+        "임상·허가·보험 적용",
+        "한국 바이오·의료기기·위탁생산 기업"
+      ],
+      "watch_industries": [
+        "바이오",
+        "헬스케어",
+        "의료기기"
+      ],
+      "watch_companies": [
+        {
+          "company_name": "삼성바이오로직스",
+          "stock_code": "207940",
+          "connection_reason": "단일판매ㆍ공급계약체결(자율공시)",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261002800830"
+        }
+      ],
+      "historical_analogues": [],
+      "invalidation_conditions": [
+        "핵심 임상 결과 실패",
+        "규제·보험 적용 지연으로 상용화 경로 단절"
+      ],
+      "research_score": 43.44
+    },
+    {
+      "research_id": "climate-water-food-infrastructure",
+      "title": "기후·물·식량·환경 인프라",
+      "horizon_months": 12,
+      "thesis": "기후 적응·수처리·식량 기술의 개선이 필수 인프라 투자와 설비 수요로 이어지는지 추적한다.",
+      "weekly_change": "strengthened",
+      "evidence_type_count": 4,
+      "top_evidence": [
+        {
+          "evidence_type": "research",
+          "title": "BALLAST: Physics-Aware Moving Target Defense for Industrial Control Systems Using a Digital Twin Safety Oracle",
+          "claim": "BALLAST는 물처리 산업제어시스템(SWaT testbed)에서 네트워크 재구성이 물리적 공정 안정성을 해치지 않도록 디지털 트윈 기반 안전 오라클을 도입해, 기존 방어법 대비 공격 탐지율을 크게 낮추면서도 안전 위반을 방지하는 데 성공했다.",
+          "event_date": "2026-10-13",
+          "source_url": "https://arxiv.org/abs/2610.18311v1",
+          "source_name": "arXiv",
+          "direction": "positive"
+        },
+        {
+          "evidence_type": "market",
+          "title": "전력기기 시장 확인 점수 16.0",
+          "claim": "프로젝트의 객관식 산업 사이클 계산에서 전력기기의 시장 확인 점수는 16.0, 상태는 AVOID입니다.",
+          "event_date": "2026-12-13",
+          "source_url": "https://data.krx.co.kr/contents/MDC/MAIN/main/index.cmd",
+          "source_name": "프로젝트 산업 사이클 DB",
+          "direction": "negative"
+        },
+        {
+          "evidence_type": "policy",
+          "title": "산업용 수처리 화학제 시장 2035년 전망: 규제 주도 수요가 성장 뒷받침 - 뉴스 및 통계",
+          "claim": "수집된 헤드라인에서 확인된 정책 사건: 산업용 수처리 화학제 시장 2035년 전망: 규제 주도 수요가 성장 뒷받침 - 뉴스 및 통계",
+          "event_date": "2026-12-11",
+          "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONUo0SVNUZmpwX2czeUFSMVhoaW1rcFQ2Rm5YcDV1UmFVczNubDhaTW9QbFllRE9KNkRYYzZRU21vZWQ2d0RaMTI3ZzJPLU1ybG1iYW8tc1lCQTlmeEtOamFLMmlqQmtKa1ZMakhqWHFMM0pvX0I5U1VQM0J2UmtNa3RDNE9KUk9mVWdWRmRZQ2dRTS0tZzdrZURqd0JSTkFKQTlGRTRfUl95OU4xSEJvUjc4RVAwd1dfUFRGVGdYdVVuTXRla1ZwM2kyaGNoejNDeGM2eWdPcUtabDE1VzNVNmRNOWlxZw?oc=5",
+          "source_name": "IndexBox",
+          "direction": "neutral"
+        },
+        {
+          "evidence_type": "corporate",
+          "title": "체코 원전, ‘삼성물산’ 참여 의향 확인…‘현대건설’ 수주방식 채택",
+          "claim": "수집된 헤드라인에서 확인된 기업 행동 사건: 체코 원전, ‘삼성물산’ 참여 의향 확인…‘현대건설’ 수주방식 채택",
+          "event_date": "2026-11-29",
+          "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zcmZGLXhFd1Yydlo1SlFOeUVDbFRWQXJJN3k1QkdpU0JjWUVpcy1Dci1KLUZJSTk4Y1g1cUZ0eUUtZ3c4TVdXaWFiR3ZqR2hNSVhZWUdPNGdUcjBqaGZ3Q19UQkYyTmI0aTZ3d3RB?oc=5",
+          "source_name": "아시아투데이",
+          "direction": "positive"
+        }
+      ],
+      "transmission_chain": [
+        "기후·자원 제약",
+        "물·식량·환경 인프라 투자",
+        "한국 설비·소재·건설 기술 기업"
+      ],
+      "watch_industries": [
+        "건설",
+        "기계",
+        "화학"
+      ],
+      "watch_companies": [],
+      "historical_analogues": [],
+      "invalidation_conditions": [
+        "정책 예산과 민간 투자 축소",
+        "기술의 경제성이 기존 방식보다 개선되지 않음"
+      ],
+      "research_score": 43.14
+    },
+    {
+      "research_id": "photonic-computing-programmable-optics",
+      "title": "광연산·프로그래머블 포토닉스",
+      "horizon_months": 12,
+      "thesis": "광행렬연산·광신경망·프로그래머블 광회로가 정확도와 재구성 가능성을 유지하면서 전자식 AI 연산의 전력·지연 병목을 줄이는지 추적한다.",
+      "weekly_change": "maintained",
+      "evidence_type_count": 3,
+      "top_evidence": [
+        {
+          "evidence_type": "market",
+          "title": "AI 인프라 시장 확인 점수 11.0",
+          "claim": "프로젝트의 객관식 산업 사이클 계산에서 AI 인프라의 시장 확인 점수는 11.0, 상태는 AVOID입니다.",
+          "event_date": "2026-12-06",
+          "source_url": "https://finance.yahoo.com/",
+          "source_name": "프로젝트 산업 사이클 DB",
+          "direction": "negative"
+        },
+        {
+          "evidence_type": "research",
+          "title": "High-dimensional Supermode Photonics Enabled by Hierarchical Supersymmetric Transformation",
+          "claim": "계층적 이산 초대칭 변환(DSUSY)을 이용해 실리콘 기반 집적회로에서 고차원 슈퍼모드 다중화 및 저손실·저간섭 전송을 실험적으로 구현하였으며, 이는 고용량 광인터커넥트와 병렬 AI 광연산에 확장 가능한 경로를 제시한다.",
+          "event_date": "2026-08-11",
+          "source_url": "https://arxiv.org/abs/2608.11099v1",
+          "source_name": "arXiv",
+          "direction": "positive"
+        },
+        {
+          "evidence_type": "policy",
+          "title": "[홍콩 특징주] 시즈테크, 1320억 조달 추진…광통신·광컴퓨팅 기술 개발 확대",
+          "claim": "정책 RSS 헤드라인에서 확인된 산업 관련 사건: [홍콩 특징주] 시즈테크, 1320억 조달 추진…광통신·광컴퓨팅 기술 개발 확대",
+          "event_date": "2026-12-03",
+          "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LRWVDb3NoRFlVR0NhTlVJRXNwSkZxMlFKVE9BTzQzNEJubnJEbWZfNkE2cnA1V2MzLXVacjdRTG1GUkFWX1V2WWlmNThCNFUtclpIamhPVzZDLWR1?oc=5",
+          "source_name": "Google News RSS",
+          "direction": "positive"
+        }
+      ],
+      "transmission_chain": [
+        "AI 연산의 전력·메모리 이동 병목",
+        "광행렬연산·프로그래머블 광회로·광전자 혼성 집적",
+        "한국 반도체 설계·패키징·소재·부품 수요"
+      ],
+      "watch_industries": [
+        "반도체",
+        "반도체 장비·소재",
+        "하드웨어·전자부품"
+      ],
+      "watch_companies": [],
+      "historical_analogues": [],
+      "invalidation_conditions": [
+        "ADC·DAC와 메모리 이동을 포함한 시스템 전력 우위가 재현되지 않음",
+        "정밀도·재구성·양산 비용 문제로 실제 AI 워크로드 채택이 지연"
+      ],
+      "research_score": 37.29
+    }
+  ],
+  "item_count": 3,
+  "usage_note": "Context for macro/flow review only; never an order or automatic trading instruction."
+}
