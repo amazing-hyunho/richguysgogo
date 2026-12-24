@@ -579,6 +579,10 @@ def build_dashboard_html(data: dict[str, object]) -> str:
     template = template.replace("__ECONOMIC_CYCLE_PANEL__", cycle_panel.read_text(encoding="utf-8"))
     macro_script = Path(__file__).resolve().parents[1] / "docs/korea_macro.js"
     template = template.replace("/* KOREA_MACRO_SCRIPT */", macro_script.read_text(encoding="utf-8"))
+    pixel_lab_panel = Path(__file__).resolve().parents[1] / "docs" / "pixel_lab_panel.html"
+    template = template.replace("__PIXEL_LAB_PANEL__", pixel_lab_panel.read_text(encoding="utf-8"))
+    pixel_lab_script = Path(__file__).resolve().parents[1] / "docs" / "pixel_lab.js"
+    template = template.replace("/* PIXEL_LAB_SCRIPT */", pixel_lab_script.read_text(encoding="utf-8"))
     return _inject_dashboard_json(template, data_json)
 
 
