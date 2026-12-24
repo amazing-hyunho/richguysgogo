@@ -1,7 +1,7 @@
 {
-  "crawled_at": "2026-12-24T16:41:53.696580+00:00",
+  "crawled_at": "2026-12-24T17:41:49.163911+00:00",
   "news_date": "2026-12-25",
-  "total_collected": 10,
+  "total_collected": 11,
   "topic_counts": [
     [
       "변동성/리스크",
@@ -9,19 +9,19 @@
     ],
     [
       "미국지수",
-      1
+      2
     ],
     [
       "반도체/AI",
       3
     ],
     [
-      "금리/연준",
+      "국내지수",
       1
     ],
     [
       "환율/달러",
-      2
+      1
     ]
   ],
   "top_articles": [
@@ -38,7 +38,7 @@
     },
     {
       "topic": "미국지수",
-      "count": 1,
+      "count": 2,
       "title": "AI주 반등에 산타랠리…S&P500, 석 달 만에 2주 연속 상승 눈앞 [월가 업&다운] - 한국경제",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kajQzX0UtMWZoOTlsVlNOWkZEWHlMMTZFcjNoV2U0bXloMVlpWFhOcE5HVGNLZGpSc2ROelRsQnZTYUVyZ2lfdjRsR0xtYlZpMVV2cXVNMUx1UQ?oc=5",
       "summary_lines": [
@@ -59,19 +59,19 @@
       ]
     },
     {
-      "topic": "금리/연준",
+      "topic": "국내지수",
       "count": 1,
-      "title": "오를까 내릴까…내년 집값, 금리 부담 속 전망 엇갈려 - 더구루",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9VUUFid3NNbTFaTHl5RUtmc0paOGpSVnIzRE8xRGl1REVlSU1SOGxYaGJsX18ybzc0MDl2V25tRzRoY3BwSldZVmhqWFExT29oV18zbjFnQkk5d0IyT3JpeGkxSQ?oc=5",
+      "title": "코스닥 승강제에 사이드카 손질…달라지는 내년 증시 - 연합뉴스TV",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DdDRzU0g2bzVOaGh5QjFRd2s5VDlCNkFMdFgzWmdtbGU0ZWtGVE9LVG9jbFdiaVVoUVlkNFRxY3VKOEZ4bVBoeFJXT3lCUW9hNU56d2JPY19NYWplbktpdk9Ta1E2a3c?oc=5",
       "summary_lines": [
-        "핵심 이슈: 오를까 내릴까…내년 집값, 금리 부담 속 전망 엇갈려 - 더구루",
+        "핵심 이슈: 코스닥 승강제에 사이드카 손질…달라지는 내년 증시 - 연합뉴스TV",
         "시장 영향 가능성: 관련 자산/섹터 변동성 점검이 필요합니다.",
         "세부 근거와 수치는 원문 링크를 통해 확인하세요."
       ]
     },
     {
       "topic": "환율/달러",
-      "count": 2,
+      "count": 1,
       "title": "미 달러화 약세…美中 무역휴전 연장에 위험 선호 - 연합인포맥스",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRTUtMUDMyYl90cEhnN2hLNDEwTktVZlBac1pWNWI0aVVNUk5LaU53NXNXeXhoLW5ZZ0xwMUhPRjF0VDBPWnZfVnBFTW10VE5UQ0pJOUI5cDRXTTNsZldwLWxHZkpheUJzU2lnNXFUVTk?oc=5",
       "summary_lines": [
@@ -83,6 +83,24 @@
   ],
   "sector_hot_topics": [
     {
+      "sector": "지수/시장",
+      "total_count": 3,
+      "topics": [
+        {
+          "topic": "미국지수",
+          "count": 2,
+          "title": "AI주 반등에 산타랠리…S&P500, 석 달 만에 2주 연속 상승 눈앞 [월가 업&다운] - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kajQzX0UtMWZoOTlsVlNOWkZEWHlMMTZFcjNoV2U0bXloMVlpWFhOcE5HVGNLZGpSc2ROelRsQnZTYUVyZ2lfdjRsR0xtYlZpMVV2cXVNMUx1UQ?oc=5"
+        },
+        {
+          "topic": "국내지수",
+          "count": 1,
+          "title": "코스닥 승강제에 사이드카 손질…달라지는 내년 증시 - 연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DdDRzU0g2bzVOaGh5QjFRd2s5VDlCNkFMdFgzWmdtbGU0ZWtGVE9LVG9jbFdiaVVoUVlkNFRxY3VKOEZ4bVBoeFJXT3lCUW9hNU56d2JPY19NYWplbktpdk9Ta1E2a3c?oc=5"
+        }
+      ]
+    },
+    {
       "sector": "IT/반도체",
       "total_count": 3,
       "topics": [
@@ -91,24 +109,6 @@
           "count": 3,
           "title": "‘빅쇼트’ 버리, 브로드컴 샀다…“엔비디아 시대 저물면 최대 수혜”[월가 업&다운] - 한국경제",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZNm81MEZyTlBHeDBEWWVNWmI5RVFadHJRMEYwUHEtVS1ubmxfT3QyQzhDazdzTXNyWC1aNnlZWWxka0llME1jQUNZaWlQbzQ1dVd6VGNrZUVxQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "sector": "매크로",
-      "total_count": 3,
-      "topics": [
-        {
-          "topic": "환율/달러",
-          "count": 2,
-          "title": "미 달러화 약세…美中 무역휴전 연장에 위험 선호 - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRTUtMUDMyYl90cEhnN2hLNDEwTktVZlBac1pWNWI0aVVNUk5LaU53NXNXeXhoLW5ZZ0xwMUhPRjF0VDBPWnZfVnBFTW10VE5UQ0pJOUI5cDRXTTNsZldwLWxHZkpheUJzU2lnNXFUVTk?oc=5"
-        },
-        {
-          "topic": "금리/연준",
-          "count": 1,
-          "title": "오를까 내릴까…내년 집값, 금리 부담 속 전망 엇갈려 - 더구루",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9VUUFid3NNbTFaTHl5RUtmc0paOGpSVnIzRE8xRGl1REVlSU1SOGxYaGJsX18ybzc0MDl2V25tRzRoY3BwSldZVmhqWFExT29oV18zbjFnQkk5d0IyT3JpeGkxSQ?oc=5"
         }
       ]
     },
@@ -125,14 +125,14 @@
       ]
     },
     {
-      "sector": "지수/시장",
+      "sector": "매크로",
       "total_count": 1,
       "topics": [
         {
-          "topic": "미국지수",
+          "topic": "환율/달러",
           "count": 1,
-          "title": "AI주 반등에 산타랠리…S&P500, 석 달 만에 2주 연속 상승 눈앞 [월가 업&다운] - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kajQzX0UtMWZoOTlsVlNOWkZEWHlMMTZFcjNoV2U0bXloMVlpWFhOcE5HVGNLZGpSc2ROelRsQnZTYUVyZ2lfdjRsR0xtYlZpMVV2cXVNMUx1UQ?oc=5"
+          "title": "미 달러화 약세…美中 무역휴전 연장에 위험 선호 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRTUtMUDMyYl90cEhnN2hLNDEwTktVZlBac1pWNWI0aVVNUk5LaU53NXNXeXhoLW5ZZ0xwMUhPRjF0VDBPWnZfVnBFTW10VE5UQ0pJOUI5cDRXTTNsZldwLWxHZkpheUJzU2lnNXFUVTk?oc=5"
         }
       ]
     }
