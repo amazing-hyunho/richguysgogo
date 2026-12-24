@@ -1,15 +1,19 @@
 {
-  "crawled_at": "2026-12-24T20:41:49.525911+00:00",
+  "crawled_at": "2026-12-24T21:41:51.385029+00:00",
   "news_date": "2026-12-25",
-  "total_collected": 25,
+  "total_collected": 31,
   "topic_counts": [
     [
       "반도체/AI",
       7
     ],
     [
+      "금리/연준",
+      3
+    ],
+    [
       "미국지수",
-      5
+      7
     ],
     [
       "정책/테마",
@@ -17,10 +21,6 @@
     ],
     [
       "변동성/리스크",
-      2
-    ],
-    [
-      "금리/연준",
       2
     ]
   ],
@@ -37,8 +37,19 @@
       ]
     },
     {
+      "topic": "금리/연준",
+      "count": 3,
+      "title": "[뉴욕 금·채권·달러] 미 국채금리 5%대 유지…달러 약세에 금 반등 - 블록미디어",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VdWxzVGtVTmRDaGI0NVVILXRrdE04ZkhkYjNtSm9TWnpuODhrMldrNlR5Z1NKRk5rclZZcDV5aUZZbzAyV0tYeklGbmktcUxkWnRaamE2Qjg?oc=5",
+      "summary_lines": [
+        "핵심 이슈: [뉴욕 금·채권·달러] 미 국채금리 5%대 유지…달러 약세에 금 반등 - 블록미디어",
+        "시장 영향 가능성: 관련 자산/섹터 변동성 점검이 필요합니다.",
+        "세부 근거와 수치는 원문 링크를 통해 확인하세요."
+      ]
+    },
+    {
       "topic": "미국지수",
-      "count": 5,
+      "count": 7,
       "title": "AI주 반등에 산타랠리…S&P500, 석 달 만에 2주 연속 상승 눈앞 [월가 업&다운] - 한국경제",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kajQzX0UtMWZoOTlsVlNOWkZEWHlMMTZFcjNoV2U0bXloMVlpWFhOcE5HVGNLZGpSc2ROelRsQnZTYUVyZ2lfdjRsR0xtYlZpMVV2cXVNMUx1UQ?oc=5",
       "summary_lines": [
@@ -68,17 +79,6 @@
         "시장 영향 가능성: 관련 자산/섹터 변동성 점검이 필요합니다.",
         "세부 근거와 수치는 원문 링크를 통해 확인하세요."
       ]
-    },
-    {
-      "topic": "금리/연준",
-      "count": 2,
-      "title": "오를까 내릴까…내년 집값, 금리 부담 속 전망 엇갈려 - 더구루",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9VUUFid3NNbTFaTHl5RUtmc0paOGpSVnIzRE8xRGl1REVlSU1SOGxYaGJsX18ybzc0MDl2V25tRzRoY3BwSldZVmhqWFExT29oV18zbjFnQkk5d0IyT3JpeGkxSQ?oc=5",
-      "summary_lines": [
-        "핵심 이슈: 오를까 내릴까…내년 집값, 금리 부담 속 전망 엇갈려 - 더구루",
-        "시장 영향 가능성: 관련 자산/섹터 변동성 점검이 필요합니다.",
-        "세부 근거와 수치는 원문 링크를 통해 확인하세요."
-      ]
     }
   ],
   "sector_hot_topics": [
@@ -96,11 +96,11 @@
     },
     {
       "sector": "지수/시장",
-      "total_count": 5,
+      "total_count": 7,
       "topics": [
         {
           "topic": "미국지수",
-          "count": 5,
+          "count": 7,
           "title": "AI주 반등에 산타랠리…S&P500, 석 달 만에 2주 연속 상승 눈앞 [월가 업&다운] - 한국경제",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kajQzX0UtMWZoOTlsVlNOWkZEWHlMMTZFcjNoV2U0bXloMVlpWFhOcE5HVGNLZGpSc2ROelRsQnZTYUVyZ2lfdjRsR0xtYlZpMVV2cXVNMUx1UQ?oc=5"
         }
@@ -119,6 +119,18 @@
       ]
     },
     {
+      "sector": "매크로",
+      "total_count": 3,
+      "topics": [
+        {
+          "topic": "금리/연준",
+          "count": 3,
+          "title": "[뉴욕 금·채권·달러] 미 국채금리 5%대 유지…달러 약세에 금 반등 - 블록미디어",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VdWxzVGtVTmRDaGI0NVVILXRrdE04ZkhkYjNtSm9TWnpuODhrMldrNlR5Z1NKRk5rclZZcDV5aUZZbzAyV0tYeklGbmktcUxkWnRaamE2Qjg?oc=5"
+        }
+      ]
+    },
+    {
       "sector": "리스크",
       "total_count": 2,
       "topics": [
@@ -127,18 +139,6 @@
           "count": 2,
           "title": "연말 증시 변동성 확대…AI 수요가 반도체 향방 가른다 - 뉴시스",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iZkwtN25tbDhjZGlPMnpOY3l3cG9BMjZXQ2lZUXFPcUs4X1ZmdHRqSHc5LWVwdWtOUl9tblZGTHRkVXN2eDVkNUZXbWZxY21SbUFQcnhiNUhTUlVVSDI0M9IBeEFVX3lxTFBlcUdfSWlaYjRkb3piTlZNWFVtdWNacVF4Nm4xRU5rUlRtSHpoWWVMX2NrTk1kdmxJMngwazNZYUs1VXgzUVlBd1VyRVE0a0V3cHUyNlNELWRFRUFnQVR5eEtZMHdVb2o4VVdzeWIyTzY5Mi1xZ2RDcQ?oc=5"
-        }
-      ]
-    },
-    {
-      "sector": "매크로",
-      "total_count": 2,
-      "topics": [
-        {
-          "topic": "금리/연준",
-          "count": 2,
-          "title": "오를까 내릴까…내년 집값, 금리 부담 속 전망 엇갈려 - 더구루",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9VUUFid3NNbTFaTHl5RUtmc0paOGpSVnIzRE8xRGl1REVlSU1SOGxYaGJsX18ybzc0MDl2V25tRzRoY3BwSldZVmhqWFExT29oV18zbjFnQkk5d0IyT3JpeGkxSQ?oc=5"
         }
       ]
     }
