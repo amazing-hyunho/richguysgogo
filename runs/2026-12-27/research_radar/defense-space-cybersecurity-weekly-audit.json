@@ -1,0 +1,30 @@
+{
+  "schema_version": "research-radar-weekly-audit-v1",
+  "prompt_version": "research_radar_paper_interpreter_v2",
+  "theme_id": "defense-space-cybersecurity",
+  "as_of": "2026-12-27",
+  "lookback_days": 28,
+  "candidate_count": 12,
+  "accepted_count": 11,
+  "rejected_count": 1,
+  "accepted_paper_ids": [
+    "2612-32261v1",
+    "2612-32419v1",
+    "2612-33196v1",
+    "2612-33334v1",
+    "2612-33848v1",
+    "2612-37489v1",
+    "2612-37590v1",
+    "2612-39062v1",
+    "2612-40285v1",
+    "2612-40569v1",
+    "2612-40859v1"
+  ],
+  "llm_model": "agy:cli-default",
+  "input_hash": "61cec6b7db0dd7a51e3030a84df328354f418018fbb1f6ceda20fd7e5b657e0e",
+  "input_tokens": 18655,
+  "output_tokens": 14072,
+  "report_status": "emerging",
+  "report_score": 0.85,
+  "generated_at": "2026-12-27T08:14:25.400332+00:00"
+}

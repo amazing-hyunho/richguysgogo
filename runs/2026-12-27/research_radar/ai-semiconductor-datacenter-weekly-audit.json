@@ -1,0 +1,30 @@
+{
+  "schema_version": "research-radar-weekly-audit-v1",
+  "prompt_version": "research_radar_paper_interpreter_v2",
+  "theme_id": "ai-semiconductor-datacenter",
+  "as_of": "2026-12-27",
+  "lookback_days": 28,
+  "candidate_count": 12,
+  "accepted_count": 11,
+  "rejected_count": 1,
+  "accepted_paper_ids": [
+    "2612-32492v1",
+    "2612-32694v1",
+    "2612-33075v1",
+    "2612-33741v1",
+    "2612-34105v1",
+    "2612-34402v1",
+    "2612-34744v1",
+    "2612-36066v1",
+    "2612-36913v1",
+    "2612-39128v1",
+    "2612-39729v1"
+  ],
+  "llm_model": "agy:cli-default",
+  "input_hash": "57d8184c9251f8ce3b85941f2be292a15ba4465b2cf1ca0235901dd526431a85",
+  "input_tokens": 19132,
+  "output_tokens": 14270,
+  "report_status": "emerging",
+  "report_score": 9.63,
+  "generated_at": "2026-12-27T08:07:27.976627+00:00"
+}

@@ -1,0 +1,223 @@
+{
+  "schema_version": "research-radar-report-v1",
+  "theme": {
+    "theme_id": "bio-health-aging",
+    "name": "바이오·의료·고령화 기술",
+    "thesis": "AI 기반 신약·진단·고령화 기술의 검증이 임상·허가·생산 수요로 이어지는지 추적한다."
+  },
+  "as_of": "2026-12-27",
+  "status": "emerging",
+  "status_label": "초기 관찰",
+  "chain_score": 0.0,
+  "confidence": 11.27,
+  "stages": [
+    {
+      "stage": "research_validation",
+      "label": "연구 검증",
+      "score": 0.0,
+      "net_signal": -3.75,
+      "confidence": 45.08,
+      "evidence_count": 3,
+      "distinct_source_count": 1,
+      "positive_count": 1,
+      "neutral_count": 1,
+      "negative_count": 1,
+      "evidence_ids": [
+        "arxiv-2612-28298v1",
+        "arxiv-2612-39824v1",
+        "arxiv-2612-41059v1"
+      ],
+      "passed": false
+    },
+    {
+      "stage": "talent_mobility",
+      "label": "인재 이동·창업",
+      "score": 0.0,
+      "net_signal": 0.0,
+      "confidence": 0.0,
+      "evidence_count": 0,
+      "distinct_source_count": 0,
+      "positive_count": 0,
+      "neutral_count": 0,
+      "negative_count": 0,
+      "evidence_ids": [],
+      "passed": false
+    },
+    {
+      "stage": "capital_formation",
+      "label": "자본 형성",
+      "score": 0.0,
+      "net_signal": 0.0,
+      "confidence": 0.0,
+      "evidence_count": 0,
+      "distinct_source_count": 0,
+      "positive_count": 0,
+      "neutral_count": 0,
+      "negative_count": 0,
+      "evidence_ids": [],
+      "passed": false
+    },
+    {
+      "stage": "infrastructure_bottleneck",
+      "label": "인프라 병목",
+      "score": 0.0,
+      "net_signal": 0.0,
+      "confidence": 0.0,
+      "evidence_count": 0,
+      "distinct_source_count": 0,
+      "positive_count": 0,
+      "neutral_count": 0,
+      "negative_count": 0,
+      "evidence_ids": [],
+      "passed": false
+    },
+    {
+      "stage": "earnings_confirmation",
+      "label": "상장사 실적 확인",
+      "score": 0.0,
+      "net_signal": 0.0,
+      "confidence": 0.0,
+      "evidence_count": 0,
+      "distinct_source_count": 0,
+      "positive_count": 0,
+      "neutral_count": 0,
+      "negative_count": 0,
+      "evidence_ids": [],
+      "passed": false
+    }
+  ],
+  "public_companies": [],
+  "evidence": [
+    {
+      "evidence_id": "arxiv-2612-28298v1",
+      "stage": "research_validation",
+      "stage_label": "연구 검증",
+      "event_type": "weekly-paper-signal",
+      "title": "Assessing Cross-Cohort Generalization of Medical Foundation Models for MRI-based Alzheimer's Disease Classification",
+      "claim": "6개 치매 코호트의 T1 강조 MRI 3,095건과 6개 의료 파운데이션 모델(SAM-Med3D, BrainIAC, 3DINO, Medical-SAM2, Curia-2, nnFoundation)을 평가한 결과, 특징 공간에서 코호트가 강하게 분리되며(평균 AUC 0.83) 미학습 외부 코호트에서 알츠하이머병 분류 AUC가 평균 0.09 하락했고, 코호트 분리도가 높을수록 외부 일반화 성능이 낮아지는 유의한 음의 상관관계(보정 전 β=-0.21, p<0.001; 인구통계·촬영 차이 보정 후 β=-0.16, p=0.001)가 모든 모델에서 확인되었다.",
+      "event_date": "2026-12-17",
+      "known_at": "2026-12-17",
+      "date_precision": "day",
+      "source_url": "https://arxiv.org/abs/2612.28298v1",
+      "source_name": "arXiv",
+      "source_kind": "academic_preprint",
+      "source_reliability": 0.75,
+      "direction": "negative",
+      "strength": 0.7,
+      "signed_signal": -0.525,
+      "limitation": "선형 프로브 기반 적응만 검증하여 전체 파인튜닝이나 도메인 적응 기법 적용 시 성능 저하가 완화되는지는 확인하지 않았고, T1 강조 MRI 기반 알츠하이머병 대 정상 인지군 이진 분류에 국한되며 실제 임상 배포 결과나 재현 자산 공개 여부는 초록에 제시되지 않았다.",
+      "tags": [
+        "weekly-paper",
+        "medical-foundation-models",
+        "alzheimers-disease",
+        "cross-cohort-generalization",
+        "mri",
+        "aging",
+        "clinical-deployment"
+      ]
+    },
+    {
+      "evidence_id": "arxiv-2612-39824v1",
+      "stage": "research_validation",
+      "stage_label": "연구 검증",
+      "event_type": "weekly-paper-signal",
+      "title": "Design and Analysis of Nano Medical Foundation Models",
+      "claim": "Qwen3-14B로 생성한 약 318,000건의 합성 데이터와 하이퍼파라미터 튜닝으로 처음부터 학습한 5,150만 파라미터 규모의 소형 의료 언어모델이 ChatGPT-5 기반 골드스탠다드 평가에서 38% 정답률을 기록해 3억 4,700만 파라미터의 BioGPT(13%)를 상회했으며, 90% 초과의 영어 유창성·문법 정확도를 유지하고 ROBOTIS OP3 휴머노이드 로봇에서 온디바이스 의료 질의응답으로 배포 가능함을 시연했다.",
+      "event_date": "2026-12-23",
+      "known_at": "2026-12-23",
+      "date_precision": "day",
+      "source_url": "https://arxiv.org/abs/2612.39824v1",
+      "source_name": "arXiv",
+      "source_kind": "academic_preprint",
+      "source_reliability": 0.75,
+      "direction": "positive",
+      "strength": 0.55,
+      "signed_signal": 0.4125,
+      "limitation": "절대 정답률이 38%에 머물러 실제 임상 적용 가능성을 입증하지 못했고, 평가가 ChatGPT-5 자동 채점과 단일 비교군(BioGPT)에 한정되며, 합성 데이터 의존에 따른 임상적 정확성·안전성 검증이나 실제 의료 현장·환자 대상 평가가 부재하다.",
+      "tags": [
+        "weekly-paper",
+        "medical-foundation-models",
+        "small-language-models",
+        "medical-qa",
+        "edge-ai",
+        "synthetic-data",
+        "digital-health"
+      ]
+    },
+    {
+      "evidence_id": "arxiv-2612-41059v1",
+      "stage": "research_validation",
+      "stage_label": "연구 검증",
+      "event_type": "weekly-paper-signal",
+      "title": "Signal or Spurious? The Diagnostic Trade-off of Debiasing Medical Vision Foundation Models",
+      "claim": "안저사진과 흉부 X선에 적용한 6개 의료 비전 파운데이션 모델에서 연령·성별 제거 시 최대 0.09 AUC 하락이 발생하지만, 연령과 성별을 매칭한 분리 검정 후에는 검정 해상도인 0.005 AUC를 넘는 성능 손실이 관찰되지 않아 대부분이 생물학적 신호가 아닌 인구통계학적 지름길 의존임을 보였으며, 교란된 소규모 데이터셋 파인튜닝 시 AUC 변화 없이 연령 의존성이 거의 2배로 증가함을 확인했다.",
+      "event_date": "2026-12-24",
+      "known_at": "2026-12-24",
+      "date_precision": "day",
+      "source_url": "https://arxiv.org/abs/2612.41059v1",
+      "source_name": "arXiv",
+      "source_kind": "academic_preprint",
+      "source_reliability": 0.75,
+      "direction": "neutral",
+      "strength": 0.7,
+      "signed_signal": 0.0,
+      "limitation": "초록에 사용된 6개 모델의 명칭과 데이터셋 규모, 재현 코드 공개 여부가 명시되지 않았고, 검정 해상도가 0.005 AUC로 제한되며 안저사진과 흉부 X선 외 다른 의료 영상이나 실제 임상 환경에서의 전향적 검증은 제시되지 않았다.",
+      "tags": [
+        "weekly-paper",
+        "medical-foundation-models",
+        "debiasing",
+        "shortcut-learning",
+        "fairness",
+        "medical-imaging",
+        "diagnostics"
+      ]
+    }
+  ],
+  "excluded_evidence": [],
+  "data_gaps": [
+    "연구 검증: 순신호 -3.75점으로 단계 통과 기준에 미달합니다.",
+    "인재 이동·창업: 기준일 현재 사용 가능한 근거가 없습니다.",
+    "자본 형성: 기준일 현재 사용 가능한 근거가 없습니다.",
+    "인프라 병목: 기준일 현재 사용 가능한 근거가 없습니다.",
+    "상장사 실적 확인: 기준일 현재 사용 가능한 근거가 없습니다.",
+    "근거와 연결된 상장사가 없습니다."
+  ],
+  "limitations": [
+    "주간 논문 레이더는 제목·초록만 해석하며 동료평가, 본문 재현성, 상용화를 자동으로 확정하지 않습니다.",
+    "논문 수와 기술 진전은 투자수익이나 기업 실적을 직접 의미하지 않습니다.",
+    "전임상·초기 연구 결과는 임상 성공과 규제 승인을 보장하지 않습니다."
+  ],
+  "methodology": {
+    "stage_order": [
+      "research_validation",
+      "talent_mobility",
+      "capital_formation",
+      "infrastructure_bottleneck",
+      "earnings_confirmation"
+    ],
+    "stage_weights": {
+      "research_validation": 0.25,
+      "talent_mobility": 0.15,
+      "capital_formation": 0.2,
+      "infrastructure_bottleneck": 0.2,
+      "earnings_confirmation": 0.2
+    },
+    "stage_score_threshold": 60.0,
+    "stage_confidence_threshold": 50.0,
+    "source_reliability": {
+      "academic_primary": 1.0,
+      "academic_preprint": 0.75,
+      "regulatory_filing": 1.0,
+      "company_filing": 0.95,
+      "company_release": 0.82,
+      "reputable_media": 0.72,
+      "secondary_analysis": 0.55,
+      "other": 0.4
+    },
+    "lookahead_rule": "Include evidence only when known_at <= as_of.",
+    "score_formula": "mean(direction * strength * source_reliability) * 100, floored at 0",
+    "confidence_formula": "source-domain diversity, source quality, and evidence agreement",
+    "company_link_formula": "mean(strength * source_reliability) * directness_weight * 100",
+    "interpretation": "Chain and link scores measure evidence maturity/connection, not expected return or valuation."
+  }
+}
